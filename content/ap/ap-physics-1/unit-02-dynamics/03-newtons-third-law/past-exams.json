@@ -1,0 +1,29 @@
+[
+  {
+    "year": 2023,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q2, Part (a)-(b)",
+    "points": 5,
+    "difficulty": "medium",
+    "question_text": "A 4.0 kg block A and a 2.0 kg block B are in contact on a frictionless horizontal table. A student pushes block A to the right with a horizontal force of 18 N.\n\n(a) Explain why the force exerted by block A on block B equals the force exerted by block B on block A, even though the blocks are accelerating to the right.\n(b) Calculate the magnitude of the contact force between block A and block B.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Explains via Newton's Third Law that A-on-B and B-on-A form an interaction pair and are always equal and opposite regardless of acceleration", "points": 2 },
+      { "criterion": "Finds system acceleration a = 18 N / (4.0 + 2.0 kg) = 3.0 m/s²", "points": 2 },
+      { "criterion": "Applies F_net = m_B a on block B to find contact force = (2.0 kg)(3.0 m/s²) = 6.0 N", "points": 1 }
+    ]
+  },
+  {
+    "year": 2019,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q1, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "easy",
+    "question_text": "A person stands at rest on a bathroom scale inside an elevator that is accelerating upward.\n\n(a) Are the normal force of the scale on the person and the gravitational force of Earth on the person a Newton's Third Law pair? Explain.\n(b) Identify the Newton's Third Law partner of the normal force exerted by the scale on the person.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "States No, because both forces act on the same object (the person) and are not equal in magnitude while accelerating", "points": 2 },
+      { "criterion": "Correctly identifies the normal force exerted downward by the person on the scale", "points": 2 }
+    ]
+  }
+]

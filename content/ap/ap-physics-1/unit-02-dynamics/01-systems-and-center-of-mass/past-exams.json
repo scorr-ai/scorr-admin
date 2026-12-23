@@ -1,0 +1,29 @@
+[
+  {
+    "year": 2023,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q1, Part (a)-(b)",
+    "points": 5,
+    "difficulty": "medium",
+    "question_text": "A 3.0 kg block sits at x = 2.0 m and a 6.0 kg block sits at x = 8.0 m on a frictionless horizontal track. They are connected by a compressed spring of negligible mass and released from rest.\n\n(a) Calculate the initial position of the center of mass of the two-block system.\n(b) After the spring pushes the blocks apart, the 3.0 kg block is at x = -1.0 m. Determine the position of the 6.0 kg block at that instant, and explain your reasoning.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Correctly calculates initial x_cm = (3.0×2.0 + 6.0×8.0)/(3.0 + 6.0) = 6.0 m", "points": 2 },
+      { "criterion": "States that the spring force is internal and there is no net external horizontal force, so x_cm remains at 6.0 m", "points": 1 },
+      { "criterion": "Sets up 6.0 = (3.0(-1.0) + 6.0 x_2) / 9.0 and solves x_2 = 9.5 m", "points": 2 }
+    ]
+  },
+  {
+    "year": 2021,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q2, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "easy",
+    "question_text": "Block A (mass m_A) and Block B (mass m_B) are in contact on a frictionless horizontal surface. A horizontal force F is applied to Block A, pushing both blocks to the right.\n\n(a) Identify all external horizontal forces acting on the (Block A + Block B) system.\n(b) Explain why the contact force between Block A and Block B does not appear in Newton's second law for the two-block system.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Correctly identifies F as the only external horizontal force on the two-block system", "points": 2 },
+      { "criterion": "Explains that the contact forces between A and B are internal to the system and cancel as an action-reaction pair", "points": 2 }
+    ]
+  }
+]

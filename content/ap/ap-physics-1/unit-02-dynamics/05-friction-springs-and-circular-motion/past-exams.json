@@ -1,0 +1,30 @@
+[
+  {
+    "year": 2023,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q3, Part (a)-(b)",
+    "points": 5,
+    "difficulty": "medium",
+    "question_text": "A 2.0 kg block rests on a rough horizontal table (μ_s = 0.50, μ_k = 0.30). A horizontal force F is gradually increased from 0 N. (Use g = 10 m/s².)\n\n(a) Calculate the minimum force F required to start the block moving.\n(b) Once the block is moving, if F is held constant at 12 N, calculate the block's acceleration.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates F_N = mg = 20 N and f_s,max = μ_s F_N = (0.50)(20) = 10 N", "points": 2 },
+      { "criterion": "Calculates kinetic friction f_k = μ_k F_N = (0.30)(20) = 6.0 N", "points": 1 },
+      { "criterion": "Applies F_net = ma: (12 - 6.0) / 2.0 = 3.0 m/s²", "points": 2 }
+    ]
+  },
+  {
+    "year": 2021,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q4 (Paragraph-Length Response)",
+    "points": 6,
+    "difficulty": "hard",
+    "question_text": "A small coin of mass m sits on a horizontal rotating turntable at a distance r from the center. The turntable spins at a constant speed v such that the coin does not slip.\n\n(a) Identify the force that provides the centripetal acceleration of the coin and state its direction.\n(b) If the turntable's rotation speed is slowly increased, explain in a clear, coherent paragraph why the coin eventually slips and what happens to the coin's path immediately after it begins to slip (neglecting kinetic friction once it slips).",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Identifies static friction directed radially inward toward the center of the turntable", "points": 2 },
+      { "criterion": "Explains that increasing v increases required centripetal force mv²/r until it exceeds maximum static friction μ_s mg", "points": 2 },
+      { "criterion": "Explains that once static friction can no longer hold it (and neglecting kinetic friction), the coin moves off along a straight line tangent to the circle (Newton's first law)", "points": 2 }
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "concept": "calculating acceleration",
+    "options": [
+      "3 m/s²",
+      "4 m/s²",
+      "48 m/s²",
+      "0.33 m/s²"
+    ],
+    "question": "A cyclist starts from rest and reaches 12 m/s in 4 s. What is the acceleration?",
+    "difficulty": 1,
+    "explanation": "a = Δv/Δt = (12 − 0)/4 = 3 m/s². Starting from rest means v_i = 0.",
+    "correct_index": 0
+  },
+  {
+    "concept": "graph interpretation",
+    "options": [
+      "Speed",
+      "Displacement",
+      "Distance",
+      "Acceleration"
+    ],
+    "question": "What does the slope of a velocity-time graph represent?",
+    "difficulty": 1,
+    "explanation": "Slope of a v-t graph = Δv/Δt = acceleration. The area under a v-t graph = displacement.",
+    "correct_index": 3
+  },
+  {
+    "concept": "acceleration direction",
+    "options": [
+      "−5 m/s²",
+      "5 m/s²",
+      "−8.3 m/s²",
+      "8.3 m/s²"
+    ],
+    "question": "A car moving at −20 m/s slows to −5 m/s in 3 s. What is the acceleration?",
+    "difficulty": 2,
+    "explanation": "a = Δv/Δt = (−5 − (−20))/3 = +15/3 = +5 m/s². Even though the car is slowing down, acceleration is positive — velocity became less negative.",
+    "correct_index": 1
+  },
+  {
+    "concept": "free fall",
+    "options": [
+      "Zero — it momentarily stops",
+      "9.8 m/s² upward",
+      "9.8 m/s² downward",
+      "Cannot be determined"
+    ],
+    "question": "A ball is thrown upward. At the very top of its trajectory, what is its acceleration?",
+    "difficulty": 2,
+    "explanation": "Gravity always acts downward at 9.8 m/s². At the peak, velocity = 0 but acceleration is still −9.8 m/s² (downward). This is a classic AP misconception.",
+    "correct_index": 2
+  },
+  {
+    "concept": "speeding up vs slowing down",
+    "options": [
+      "Slowing down",
+      "Speeding up",
+      "At rest",
+      "Moving in the positive direction"
+    ],
+    "question": "An object has velocity = −8 m/s and acceleration = −2 m/s². The object is:",
+    "difficulty": 2,
+    "explanation": "Both velocity and acceleration are negative — they point in the same direction. Same-direction v and a means the object is speeding up (getting faster in the negative direction).",
+    "correct_index": 1
+  },
+  {
+    "concept": "graph interpretation",
+    "options": [
+      "Acceleration",
+      "Force",
+      "Displacement",
+      "Speed"
+    ],
+    "question": "What does the area under a velocity-time graph represent?",
+    "difficulty": 1,
+    "explanation": "Area under a v-t graph = displacement. This is a key AP graph skill. The slope gives acceleration; the area gives displacement.",
+    "correct_index": 2
+  },
+  {
+    "concept": "calculating acceleration",
+    "options": [
+      "−5 m/s²",
+      "5 m/s²",
+      "−0.2 m/s²",
+      "−125 m/s²"
+    ],
+    "question": "A car brakes from +25 m/s to rest in 5 s. What is the acceleration?",
+    "difficulty": 1,
+    "explanation": "a = (0 − 25)/5 = −5 m/s². Negative because acceleration opposes the direction of motion (decelerating while moving in the positive direction).",
+    "correct_index": 0
+  },
+  {
+    "concept": "speeding up vs slowing down",
+    "options": [
+      "Positive",
+      "Zero",
+      "Negative",
+      "Either positive or negative"
+    ],
+    "question": "An object moves in the negative direction and is speeding up. Its acceleration must be:",
+    "difficulty": 2,
+    "explanation": "Speeding up means velocity and acceleration are in the same direction. If the object moves in the negative direction (negative velocity) and speeds up, acceleration must also be negative.",
+    "correct_index": 2
+  },
+  {
+    "concept": "free fall",
+    "options": [
+      "(a) −9.8 m/s², (b) 1.53 s",
+      "(a) 0 at peak, (b) 1.53 s",
+      "(a) −9.8 m/s², (b) 3.06 s",
+      "(a) +9.8 m/s², (b) 1.53 s"
+    ],
+    "question": "[FRQ] A ball is thrown upward at +15 m/s. (a) What is the acceleration throughout the flight? (b) How long does it take to reach the peak? (g = 9.8 m/s²)",
+    "difficulty": 2,
+    "explanation": "(a) Acceleration = −9.8 m/s² throughout — gravity never turns off, even at the peak. (b) At peak, v = 0. Using v = v_i + at: 0 = 15 + (−9.8)t → t = 15/9.8 ≈ 1.53 s.",
+    "correct_index": 0
+  },
+  {
+    "concept": "graph interpretation",
+    "options": [
+      "(a) −2 m/s², (b) straight line sloping down; area = displacement",
+      "(a) 2 m/s², (b) curve; area = acceleration",
+      "(a) −0.5 m/s², (b) horizontal line; area = velocity",
+      "(a) −2 m/s², (b) parabola; area = distance"
+    ],
+    "question": "[FRQ] A train decelerates uniformly from 30 m/s to 0 in 15 s. (a) Find its acceleration. (b) On a v-t graph, what shape would this produce and what does the area represent?",
+    "difficulty": 3,
+    "explanation": "(a) a = (0 − 30)/15 = −2 m/s². (b) Uniform (constant) acceleration produces a straight line on a v-t graph. The area under the line (a triangle here) equals the displacement: (1/2)(30)(15) = 225 m.",
+    "correct_index": 0
+  }
+]

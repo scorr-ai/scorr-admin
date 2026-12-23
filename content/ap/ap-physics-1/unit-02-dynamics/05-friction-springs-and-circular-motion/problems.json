@@ -1,0 +1,132 @@
+[
+  {
+    "question": "A 10 kg block rests on a horizontal floor with μ_s = 0.40 and μ_k = 0.30 (g = 10 m/s²). A horizontal force of 25 N is applied to the block. What is the magnitude of the friction force?",
+    "options": [
+      "40 N",
+      "30 N",
+      "25 N",
+      "0 N"
+    ],
+    "correct_index": 2,
+    "explanation": "Maximum static friction is f_s,max = μ_s mg = 0.40 × 100 = 40 N. Since the applied force (25 N) is less than 40 N, the block does not move and static friction matches the 25 N applied force.",
+    "difficulty": 2,
+    "concept": "static friction"
+  },
+  {
+    "question": "A vertical spring with spring constant k = 200 N/m stretches by 0.15 m when a block hangs from it at rest (g = 10 m/s²). What is the mass of the block?",
+    "options": [
+      "1.5 kg",
+      "3.0 kg",
+      "15 kg",
+      "30 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "At equilibrium, mg = kΔx → m(10) = 200(0.15) = 30 N → m = 3.0 kg.",
+    "difficulty": 1,
+    "concept": "Hooke's law"
+  },
+  {
+    "question": "A car travels around a flat circular track at constant speed v. If the speed of the car is doubled to 2v on the same track, by what factor does the required centripetal force change?",
+    "options": [
+      "Increases by a factor of 2",
+      "Increases by a factor of 4",
+      "Decreases by a factor of 2",
+      "Remains unchanged"
+    ],
+    "correct_index": 1,
+    "explanation": "F_c = mv²/r is proportional to v². Doubling v increases F_c by 2² = 4.",
+    "difficulty": 1,
+    "concept": "centripetal force scaling"
+  },
+  {
+    "question": "A ball on a string is swung in a vertical circle. At the very top of the circle, what is the direction of the net force on the ball?",
+    "options": [
+      "Upward",
+      "Downward (toward the center)",
+      "Tangent to the circle",
+      "Zero"
+    ],
+    "correct_index": 1,
+    "explanation": "Centripetal acceleration always points toward the center of the circle. At the top of a vertical circle, the center is directly below the ball (downward).",
+    "difficulty": 2,
+    "concept": "vertical circular motion"
+  },
+  {
+    "question": "A 2.0 kg block slides across a rough horizontal floor (μ_k = 0.25, g = 10 m/s²) with an initial speed of 10 m/s and no horizontal push. What is the magnitude of its deceleration?",
+    "options": [
+      "0.25 m/s²",
+      "2.5 m/s²",
+      "5.0 m/s²",
+      "10 m/s²"
+    ],
+    "correct_index": 1,
+    "explanation": "f_k = μ_k mg = 0.25(2.0)(10) = 5.0 N. So a = f_k / m = 5.0 / 2.0 = 2.5 m/s² (or simply μ_k g).",
+    "difficulty": 2,
+    "concept": "kinetic friction deceleration"
+  },
+  {
+    "question": "A 4.0 kg block is pushed across a rough floor at constant velocity by a horizontal force of 16 N (g = 10 m/s²). What is the coefficient of kinetic friction μ_k?",
+    "options": [
+      "0.25",
+      "0.40",
+      "0.60",
+      "4.0"
+    ],
+    "correct_index": 1,
+    "explanation": "Constant velocity means f_k = F_push = 16 N. With F_N = mg = 40 N, μ_k = f_k / F_N = 16 / 40 = 0.40.",
+    "difficulty": 1,
+    "concept": "kinetic friction coefficient"
+  },
+  {
+    "question": "Two springs with spring constants k_1 = 100 N/m and k_2 = 300 N/m are each stretched by the same distance 0.10 m. How does the force required for spring 2 compare to spring 1?",
+    "options": [
+      "One-third as large",
+      "The same",
+      "3 times as large",
+      "9 times as large"
+    ],
+    "correct_index": 2,
+    "explanation": "By Hooke's Law F_s = kΔx, for the same Δx, F_s is directly proportional to k, so 300/100 = 3 times as large.",
+    "difficulty": 1,
+    "concept": "Hooke's law comparison"
+  },
+  {
+    "question": "A 0.50 kg ball attached to a 1.0 m string is swung in a vertical circle. At the very top of the circle, the ball's speed is 4.0 m/s (g = 10 m/s²). What is the tension in the string at the top?",
+    "options": [
+      "3.0 N",
+      "5.0 N",
+      "8.0 N",
+      "13.0 N"
+    ],
+    "correct_index": 0,
+    "explanation": "At the top, both T and mg point downward toward the center: T + mg = mv²/r → T + 5.0 = 0.50(16)/1.0 = 8.0 N → T = 3.0 N.",
+    "difficulty": 3,
+    "concept": "vertical circle top tension"
+  },
+  {
+    "question": "A car drives over the top of a circular hill of radius R at speed v. How does the normal force F_N from the road compare to the car's weight mg at the crest of the hill?",
+    "options": [
+      "F_N > mg",
+      "F_N = mg",
+      "F_N < mg",
+      "F_N = mv²/R"
+    ],
+    "correct_index": 2,
+    "explanation": "At the top of the hill, acceleration points downward toward the center: mg - F_N = mv²/R → F_N = mg - mv²/R < mg.",
+    "difficulty": 2,
+    "concept": "circular hill normal force"
+  },
+  {
+    "question": "A block sits on a rough ramp inclined at angle θ. The block remains at rest. As θ is slowly increased just before the block begins to slip, what happens to the static friction force?",
+    "options": [
+      "It decreases because F_N decreases",
+      "It remains constant",
+      "It increases to match mg sin θ until it reaches μ_s mg cos θ",
+      "It equals μ_k mg cos θ"
+    ],
+    "correct_index": 2,
+    "explanation": "While at rest, static friction balances the parallel component of gravity: f_s = mg sin θ, which increases with θ until it hits its maximum μ_s F_N = μ_s mg cos θ.",
+    "difficulty": 3,
+    "concept": "static friction on incline"
+  }
+]

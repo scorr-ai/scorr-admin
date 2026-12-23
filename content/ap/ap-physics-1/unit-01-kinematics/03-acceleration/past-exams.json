@@ -1,0 +1,56 @@
+[
+  {
+    "year": 2023,
+    "points": 5,
+    "rubric": [
+      {
+        "points": 2,
+        "criterion": "Describes collecting multiple velocity-time data points during the run (and repeating trials for reliability)"
+      },
+      {
+        "points": 1,
+        "criterion": "States that constant acceleration produces a linear velocity-vs-time graph"
+      },
+      {
+        "points": 1,
+        "criterion": "Identifies the slope of the v-vs-t graph as the acceleration"
+      },
+      {
+        "points": 1,
+        "criterion": "Identifies the area under the v-vs-t graph as the displacement"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "medium",
+    "diagram_url": null,
+    "question_ref": "Free Response Q3 (Experimental Design)",
+    "question_text": "A student releases a low-friction cart from rest at the top of an inclined track. A motion detector placed at the top of the track records the cart's position and velocity as a function of time.\n\n(a) Describe an experimental procedure to verify whether the cart's acceleration down the incline is constant.\n(b) Explain how the student can use a velocity-versus-time graph to determine both the cart's acceleration and its total displacement."
+  },
+  {
+    "year": 2020,
+    "points": 5,
+    "rubric": [
+      {
+        "points": 1,
+        "criterion": "States velocity at maximum height is 0 m/s"
+      },
+      {
+        "points": 1,
+        "criterion": "States acceleration at maximum height is -10 m/s² (downward)"
+      },
+      {
+        "points": 2,
+        "criterion": "Correctly describes v(t) as a straight line with negative slope -10 m/s² crossing v = 0 at t = 1.5 s, and a(t) as a constant horizontal line at -10 m/s²"
+      },
+      {
+        "points": 1,
+        "criterion": "Explains that gravity acts downward continuously throughout the flight (or velocity is changing from positive to negative, so Δv/Δt remains negative)"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "hard",
+    "diagram_url": null,
+    "question_ref": "Free Response Q2, Part (a)-(b)",
+    "question_text": "A ball is thrown straight upward from ground level with an initial speed of 15 m/s. Take upward as the positive direction and use g = 10 m/s². Air resistance is negligible.\n\n(a) State the velocity and the acceleration of the ball at the exact instant it reaches its maximum height.\n(b) Describe the velocity-vs-time and acceleration-vs-time graphs from launch until the ball returns to the ground, and explain why the acceleration does not change sign at the peak."
+  }
+]

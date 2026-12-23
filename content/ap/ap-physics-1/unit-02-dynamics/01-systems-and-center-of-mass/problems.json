@@ -1,0 +1,132 @@
+[
+  {
+    "question": "A 2.0 kg mass is at x = 0 m and a 4.0 kg mass is at x = 6.0 m. Where is the center of mass of the system?",
+    "options": [
+      "x = 2.0 m",
+      "x = 3.0 m",
+      "x = 4.0 m",
+      "x = 5.0 m"
+    ],
+    "correct_index": 2,
+    "explanation": "x_cm = (2.0×0 + 4.0×6.0) / (2.0 + 4.0) = 24.0 / 6.0 = 4.0 m, closer to the heavier 4.0 kg mass.",
+    "difficulty": 1,
+    "concept": "center of mass calculation"
+  },
+  {
+    "question": "Two blocks A and B are connected by a taut string on a frictionless table and pulled by a hand on block B. If the system is defined as (Block A + Block B + string), which force is an internal force?",
+    "options": [
+      "The pull of the hand on Block B",
+      "The normal force from the table on Block A",
+      "The tension force of the string between Block A and Block B",
+      "Earth's gravitational pull on Block B"
+    ],
+    "correct_index": 2,
+    "explanation": "Both blocks and the string are inside the system, so the tension acting between them is an internal force and cancels out when analyzing the whole system.",
+    "difficulty": 1,
+    "concept": "internal vs external forces"
+  },
+  {
+    "question": "A 1000 kg boat is at rest in still water. A 100 kg person walks from the back of the boat toward the front. Neglecting water resistance, what happens to the center of mass of the (boat + person) system?",
+    "options": [
+      "It moves forward with the person",
+      "It moves backward with the boat",
+      "It remains stationary",
+      "It accelerates forward then stops"
+    ],
+    "correct_index": 2,
+    "explanation": "With no net external horizontal force (water resistance is neglected), the center of mass of the system cannot accelerate and remains stationary.",
+    "difficulty": 2,
+    "concept": "center of mass motion"
+  },
+  {
+    "question": "Three identical 1.0 kg spheres are placed at x = 0 m, x = 3.0 m, and x = 6.0 m. What is x_cm?",
+    "options": [
+      "2.0 m",
+      "3.0 m",
+      "4.5 m",
+      "9.0 m"
+    ],
+    "correct_index": 1,
+    "explanation": "x_cm = (1×0 + 1×3 + 1×6) / 3 = 9 / 3 = 3.0 m.",
+    "difficulty": 1,
+    "concept": "center of mass calculation"
+  },
+  {
+    "question": "Two ice skaters push off each other on frictionless ice. Skater 1 has mass 50 kg and Skater 2 has mass 75 kg. Which statement about the (Skater 1 + Skater 2) system is true after they push off?",
+    "options": [
+      "The center of mass moves toward Skater 1 because Skater 1 is faster",
+      "The center of mass moves toward Skater 2 because Skater 2 is heavier",
+      "The center of mass remains at rest because the push is an internal force",
+      "The center of mass accelerates upward"
+    ],
+    "correct_index": 2,
+    "explanation": "The push between the skaters is internal to the two-skater system. With zero net external horizontal force, the center of mass stays at rest.",
+    "difficulty": 2,
+    "concept": "internal vs external forces"
+  },
+  {
+    "question": "A 3.0 kg block is at x = -2.0 m and a 1.0 kg block is at x = +6.0 m. Where is the center of mass of the system?",
+    "options": [
+      "x = 0.0 m",
+      "x = +2.0 m",
+      "x = +1.0 m",
+      "x = -1.0 m"
+    ],
+    "correct_index": 0,
+    "explanation": "x_cm = (3.0(-2.0) + 1.0(6.0)) / (3.0 + 1.0) = (-6.0 + 6.0) / 4.0 = 0.0 m.",
+    "difficulty": 1,
+    "concept": "center of mass calculation"
+  },
+  {
+    "question": "A projectile is launched into the air and explodes at the top of its trajectory into two fragments of equal mass. Neglecting air resistance, what path does the center of mass of the two-fragment system follow after the explosion?",
+    "options": [
+      "It drops straight down vertically",
+      "It continues along the exact same parabolic trajectory",
+      "It stops in mid-air at the explosion point",
+      "It follows a steeper parabola"
+    ],
+    "correct_index": 1,
+    "explanation": "The explosion is an internal force. The only external force is gravity, so the center of mass continues along the original parabolic path as if no explosion occurred.",
+    "difficulty": 2,
+    "concept": "center of mass motion"
+  },
+  {
+    "question": "A 4.0 kg mass at (x = 0, y = 0) and a 4.0 kg mass at (x = 4.0 m, y = 0) are joined with a 2.0 kg mass at (x = 2.0 m, y = 5.0 m). What is the y-coordinate of the center of mass?",
+    "options": [
+      "1.0 m",
+      "2.0 m",
+      "2.5 m",
+      "5.0 m"
+    ],
+    "correct_index": 0,
+    "explanation": "y_cm = (4.0×0 + 4.0×0 + 2.0×5.0) / (4.0 + 4.0 + 2.0) = 10.0 / 10.0 = 1.0 m.",
+    "difficulty": 2,
+    "concept": "2D center of mass"
+  },
+  {
+    "question": "If the system is chosen as ONLY Block A (excluding Block B and the connecting rope), how is the tension force from the rope on Block A classified?",
+    "options": [
+      "An internal force",
+      "An external force",
+      "A fictitious force",
+      "Zero force"
+    ],
+    "correct_index": 1,
+    "explanation": "Because the rope is outside the system boundary, the force it exerts on Block A is an external force.",
+    "difficulty": 1,
+    "concept": "system boundary"
+  },
+  {
+    "question": "A 1.0 kg cart and a 3.0 kg cart are connected by a compressed spring on a frictionless track and released from rest. When the 1.0 kg cart has moved 0.60 m to the left, how far has the 3.0 kg cart moved?",
+    "options": [
+      "0.20 m to the right",
+      "0.60 m to the right",
+      "1.80 m to the right",
+      "0.15 m to the right"
+    ],
+    "correct_index": 0,
+    "explanation": "With no external horizontal force, Δx_cm = 0 → m_1 Δx_1 + m_2 Δx_2 = 0 → 1.0(-0.60) + 3.0(Δx_2) = 0 → Δx_2 = +0.20 m (to the right).",
+    "difficulty": 3,
+    "concept": "center of mass displacement"
+  }
+]

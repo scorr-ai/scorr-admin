@@ -1,0 +1,132 @@
+[
+  {
+    "question": "Which of the following should NEVER be drawn on a free-body diagram?",
+    "options": [
+      "Normal force",
+      "Tension force",
+      "Velocity or net force (ma) arrow",
+      "Gravitational force"
+    ],
+    "correct_index": 2,
+    "explanation": "A free-body diagram shows only the individual physical forces acting ON the object. Velocity and ma are not forces.",
+    "difficulty": 1,
+    "concept": "free-body diagram rules"
+  },
+  {
+    "question": "A 4.0 kg block sits on a horizontal table while a student pushes straight down on it with a 15 N force. Using g = 10 m/s², what is the normal force exerted by the table on the block?",
+    "options": [
+      "25 N",
+      "40 N",
+      "55 N",
+      "15 N"
+    ],
+    "correct_index": 2,
+    "explanation": "Vertical equilibrium gives F_N = mg + F_push = (4.0)(10) + 15 = 40 + 15 = 55 N.",
+    "difficulty": 2,
+    "concept": "normal force"
+  },
+  {
+    "question": "A 10 kg box rests on a frictionless ramp inclined at 37° (sin 37° = 0.60, cos 37° = 0.80, g = 10 m/s²). What is the component of gravity parallel to the ramp?",
+    "options": [
+      "60 N",
+      "80 N",
+      "100 N",
+      "40 N"
+    ],
+    "correct_index": 0,
+    "explanation": "F_g∥ = mg sin θ = (10)(10)(0.60) = 60 N down the ramp.",
+    "difficulty": 1,
+    "concept": "inclined plane components"
+  },
+  {
+    "question": "A ball is thrown straight upward and is currently rising in the air (neglect air resistance). What forces act on the ball?",
+    "options": [
+      "An upward throw force and downward gravity",
+      "Only downward gravity",
+      "Upward velocity and downward gravity",
+      "No forces act once it leaves the hand"
+    ],
+    "correct_index": 1,
+    "explanation": "Once the ball leaves the hand, the hand is no longer in contact with it. Only Earth's downward gravitational force acts on the ball.",
+    "difficulty": 2,
+    "concept": "identifying forces"
+  },
+  {
+    "question": "A 5.0 kg crate is pulled across a rough floor at constant velocity by a rope angled 30° above the horizontal with tension T. How does the normal force F_N compare to the crate's weight mg?",
+    "options": [
+      "F_N > mg",
+      "F_N = mg",
+      "F_N < mg",
+      "F_N = 0"
+    ],
+    "correct_index": 2,
+    "explanation": "The rope has an upward component T sin 30°, so F_N + T sin 30° = mg, meaning F_N = mg - T sin 30° < mg.",
+    "difficulty": 2,
+    "concept": "normal force with angled pull"
+  },
+  {
+    "question": "A 10 kg block rests on a frictionless ramp inclined at 37° (sin 37° = 0.60, cos 37° = 0.80, g = 10 m/s²). What is the normal force exerted by the ramp on the block?",
+    "options": [
+      "60 N",
+      "80 N",
+      "100 N",
+      "125 N"
+    ],
+    "correct_index": 1,
+    "explanation": "Perpendicular to the ramp, F_N = mg cos θ = (10)(10)(0.80) = 80 N.",
+    "difficulty": 1,
+    "concept": "inclined plane normal force"
+  },
+  {
+    "question": "A 3.0 kg picture frame hangs symmetrically from two strings, each making an angle of 30° above the horizontal (g = 10 m/s², sin 30° = 0.50). What is the tension in each string?",
+    "options": [
+      "15 N",
+      "30 N",
+      "60 N",
+      "10 N"
+    ],
+    "correct_index": 1,
+    "explanation": "Vertical equilibrium: 2 T sin 30° = mg → 2 T (0.50) = 30 N → T = 30 N.",
+    "difficulty": 2,
+    "concept": "tension components"
+  },
+  {
+    "question": "A block slides up a frictionless incline after being given an initial push. After it leaves the hand and is still sliding up the incline, how many forces act on the block?",
+    "options": [
+      "One (gravity)",
+      "Two (gravity and normal force)",
+      "Three (gravity, normal force, and an upward push force)",
+      "Four (gravity, normal force, upward push, and friction)"
+    ],
+    "correct_index": 1,
+    "explanation": "The incline is frictionless and the hand is no longer touching the block, so only gravity and the normal force act on it.",
+    "difficulty": 2,
+    "concept": "identifying forces"
+  },
+  {
+    "question": "A 5.0 kg block is pressed horizontally against a vertical wall by a horizontal push force of 80 N. What is the normal force exerted by the wall on the block?",
+    "options": [
+      "50 N upward",
+      "80 N away from the wall",
+      "80 N into the wall",
+      "130 N"
+    ],
+    "correct_index": 1,
+    "explanation": "The normal force is perpendicular to the vertical wall, balancing the 80 N horizontal push and pointing away from the wall.",
+    "difficulty": 2,
+    "concept": "normal force direction"
+  },
+  {
+    "question": "As the angle θ of an incline increases from 0° toward 90°, what happens to the normal force F_N = mg cos θ and the parallel gravity component F_g∥ = mg sin θ?",
+    "options": [
+      "Both F_N and F_g∥ increase",
+      "F_N increases and F_g∥ decreases",
+      "F_N decreases and F_g∥ increases",
+      "Both remain constant"
+    ],
+    "correct_index": 2,
+    "explanation": "As θ increases from 0° to 90°, cos θ decreases toward 0 (so F_N decreases) while sin θ increases toward 1 (so F_g∥ increases).",
+    "difficulty": 1,
+    "concept": "inclined plane limiting cases"
+  }
+]

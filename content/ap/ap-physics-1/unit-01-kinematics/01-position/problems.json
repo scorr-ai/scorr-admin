@@ -1,0 +1,132 @@
+[
+  {
+    "concept": "displacement vs distance",
+    "options": [
+      "5 m east",
+      "11 m east",
+      "5 m west",
+      "11 m"
+    ],
+    "question": "A student walks 8 m east then 3 m west. What is the student's displacement?",
+    "difficulty": 1,
+    "explanation": "Displacement = x_f − x_i = (8−3) − 0 = 5 m east. Distance would be 8+3 = 11 m. Displacement only cares about start and end, not path.",
+    "correct_index": 0
+  },
+  {
+    "concept": "scalar vs vector",
+    "options": [
+      "Displacement",
+      "Velocity",
+      "Distance",
+      "Acceleration"
+    ],
+    "question": "Which of the following is a scalar quantity?",
+    "difficulty": 1,
+    "explanation": "Distance is a scalar — magnitude only, no direction. Displacement, velocity, and acceleration are all vectors.",
+    "correct_index": 2
+  },
+  {
+    "concept": "displacement calculation",
+    "options": [
+      "+11 m",
+      "+3 m",
+      "−11 m",
+      "−3 m"
+    ],
+    "question": "An object starts at x = −4 m and ends at x = +7 m. What is its displacement?",
+    "difficulty": 1,
+    "explanation": "Δx = x_f − x_i = 7 − (−4) = +11 m. Be careful with negative starting positions.",
+    "correct_index": 0
+  },
+  {
+    "concept": "displacement vs distance",
+    "options": [
+      "400 m",
+      "0 m",
+      "800 m",
+      "200 m"
+    ],
+    "question": "A runner completes one full lap around a 400 m track. What is her displacement?",
+    "difficulty": 1,
+    "explanation": "After one full lap the runner is back at start. Displacement = x_f − x_i = 0. Distance = 400 m.",
+    "correct_index": 1
+  },
+  {
+    "concept": "displacement calculation",
+    "options": [
+      "−40 m",
+      "40 m",
+      "−20 m",
+      "20 m"
+    ],
+    "question": "A car moves from x = 10 m to x = −30 m. What is the displacement?",
+    "difficulty": 2,
+    "explanation": "Δx = x_f − x_i = −30 − 10 = −40 m. The negative sign means the car moved in the negative direction.",
+    "correct_index": 0
+  },
+  {
+    "concept": "displacement properties",
+    "options": [
+      "Displacement equals distance traveled",
+      "Displacement can be negative",
+      "Displacement is always positive",
+      "Displacement has no units"
+    ],
+    "question": "Which statement about displacement is always true?",
+    "difficulty": 2,
+    "explanation": "Displacement is a vector and can be negative. It equals distance only when motion is in one direction with no backtracking.",
+    "correct_index": 1
+  },
+  {
+    "concept": "displacement interpretation",
+    "options": [
+      "The object did not move",
+      "The object returned to its starting position",
+      "The distance traveled is 0",
+      "The object moved in a straight line"
+    ],
+    "question": "An object has a displacement of 0. Which of the following must be true?",
+    "difficulty": 2,
+    "explanation": "Displacement = 0 means final position = initial position. The object could have traveled any path and returned to start.",
+    "correct_index": 1
+  },
+  {
+    "concept": "2D displacement",
+    "options": [
+      "14 km",
+      "10 km",
+      "2 km",
+      "48 km"
+    ],
+    "question": "A hiker walks 6 km north then 8 km east. What is the magnitude of her displacement?",
+    "difficulty": 3,
+    "explanation": "Using the Pythagorean theorem: |Δr| = √(6² + 8²) = √100 = 10 km. Distance = 14 km.",
+    "correct_index": 1
+  },
+  {
+    "concept": "distance and displacement",
+    "options": [
+      "(a) 20 m, (b) 4 m east",
+      "(a) 20 m, (b) 14 m east",
+      "(a) 14 m, (b) 4 m east",
+      "(a) 4 m, (b) 20 m east"
+    ],
+    "question": "[FRQ] A particle moves 12 m east, then 5 m west, then 3 m west. (a) Total distance? (b) Displacement?",
+    "difficulty": 2,
+    "explanation": "(a) Distance = 12 + 5 + 3 = 20 m. (b) Displacement = 12 − 5 − 3 = +4 m east. Distance is always additive; displacement tracks direction.",
+    "correct_index": 0
+  },
+  {
+    "concept": "distance and displacement",
+    "options": [
+      "Distance = 18 m, Displacement = +2 m",
+      "Distance = 10 m, Displacement = +2 m",
+      "Distance = 14 m, Displacement = +6 m",
+      "Distance = 2 m, Displacement = +14 m"
+    ],
+    "question": "[FRQ] A student starts at x = +2 m, walks to x = −6 m, then back to x = +4 m. Find total distance and displacement.",
+    "difficulty": 3,
+    "explanation": "Leg 1: |2−(−6)| = 8 m. Leg 2: |(−6)−4| = 10 m. Total distance = 18 m. Displacement = x_f − x_i = 4 − 2 = +2 m.",
+    "correct_index": 0
+  }
+]

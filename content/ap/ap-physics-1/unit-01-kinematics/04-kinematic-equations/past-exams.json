@@ -1,0 +1,56 @@
+[
+  {
+    "year": 2024,
+    "points": 5,
+    "rubric": [
+      {
+        "points": 1,
+        "criterion": "Uses v = v_0 + at to find stopping time t = 8.0 s"
+      },
+      {
+        "points": 2,
+        "criterion": "Uses v² = v_0² + 2aΔx (or Δx = v_0 t + ½at²) to find stopping distance Δx = 96 m"
+      },
+      {
+        "points": 1,
+        "criterion": "States stopping distance increases by a factor of 4"
+      },
+      {
+        "points": 1,
+        "criterion": "Justifies using Δx = -v_0² / (2a), showing Δx is proportional to v_0²"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "medium",
+    "diagram_url": null,
+    "question_ref": "Free Response Q1, Part (a)-(b)",
+    "question_text": "A commuter train initially traveling at 24 m/s applies its brakes, resulting in a constant deceleration of 3.0 m/s².\n\n(a) Calculate the time required for the train to come to a complete stop and the distance it travels while braking.\n(b) If the train's initial speed had been doubled to 48 m/s with the same braking deceleration, by what factor would the stopping distance change? Justify your answer using a kinematic equation."
+  },
+  {
+    "year": 2021,
+    "points": 6,
+    "rubric": [
+      {
+        "points": 2,
+        "criterion": "Sets positions equal: x_A(t) = 20t and x_B(t) = ½(4.0)t² = 2.0t²"
+      },
+      {
+        "points": 1,
+        "criterion": "Solves 20t = 2.0t² for t > 0 to get t = 10 s"
+      },
+      {
+        "points": 1,
+        "criterion": "Calculates meeting distance: x = 20(10) = 200 m"
+      },
+      {
+        "points": 2,
+        "criterion": "Calculates Car B speed at t = 10 s: v_B = (4.0 m/s²)(10 s) = 40 m/s"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "hard",
+    "diagram_url": null,
+    "question_ref": "Free Response Q3, Part (a)-(b)",
+    "question_text": "At t = 0, Car A passes a milepost moving at a constant speed of 20 m/s. At the exact same instant t = 0, Car B starts from rest at the milepost and accelerates uniformly at 4.0 m/s² in the same direction.\n\n(a) Determine the time t when Car B catches up to Car A, and the distance from the milepost where they meet.\n(b) Calculate Car B's speed at the instant it catches Car A."
+  }
+]

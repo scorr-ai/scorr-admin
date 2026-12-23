@@ -1,0 +1,56 @@
+[
+  {
+    "year": 2023,
+    "points": 4,
+    "rubric": [
+      {
+        "points": 1,
+        "criterion": "Correctly calculates first leg distance |(-4.0) - (+6.0)| = 10.0 m and second leg |(+1.0) - (-4.0)| = 5.0 m"
+      },
+      {
+        "points": 1,
+        "criterion": "Correct total distance traveled: 15.0 m"
+      },
+      {
+        "points": 1,
+        "criterion": "Uses Δx = x_f - x_i = (+1.0 m) - (+6.0 m)"
+      },
+      {
+        "points": 1,
+        "criterion": "Correct net displacement with direction: -5.0 m (or 5.0 m west)"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "easy",
+    "diagram_url": null,
+    "question_ref": "Free Response Q1, Part (a)-(b)",
+    "question_text": "A student walks along a straight east-west sidewalk. Taking east as the positive direction and a flagpole as x = 0, the student starts at x_i = +6.0 m, walks to x_1 = -4.0 m, and then walks back to x_f = +1.0 m.\n\n(a) Calculate the total distance traveled by the student.\n(b) Calculate the net displacement of the student, including both magnitude and direction."
+  },
+  {
+    "year": 2021,
+    "points": 5,
+    "rubric": [
+      {
+        "points": 1,
+        "criterion": "States both runners have the same net displacement (+20 m)"
+      },
+      {
+        "points": 1,
+        "criterion": "States Runner A travels a greater distance (180 m vs 20 m)"
+      },
+      {
+        "points": 1,
+        "criterion": "Correctly identifies Runner A as having the greater average speed (total distance / T)"
+      },
+      {
+        "points": 2,
+        "criterion": "Correctly states both have the same average velocity (Δx / T = +20 m / T)"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "medium",
+    "diagram_url": null,
+    "question_ref": "Free Response Q2, Part (a)-(b)",
+    "question_text": "Two runners, A and B, start at x = 0 at t = 0 on a straight track. Runner A runs to x = +100 m and immediately turns around, finishing at x = +20 m at time T. Runner B runs directly from x = 0 to x = +20 m, arriving at the same time T.\n\n(a) Compare the net displacements and total distances traveled by Runner A and Runner B.\n(b) Explain which runner has the greater average speed, and compare their average velocities over the interval 0 to T."
+  }
+]

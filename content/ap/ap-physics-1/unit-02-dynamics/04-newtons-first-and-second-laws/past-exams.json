@@ -1,0 +1,30 @@
+[
+  {
+    "year": 2024,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q2, Part (a)-(c)",
+    "points": 6,
+    "difficulty": "medium",
+    "question_text": "Block A (mass 4.0 kg) rests on a frictionless horizontal table and is connected by a light string passing over a frictionless pulley to a hanging Block B (mass 2.0 kg). The system is released from rest. (Use g = 10 m/s².)\n\n(a) Calculate the acceleration of the blocks.\n(b) Calculate the tension in the string.\n(c) Explain qualitatively why the tension in the string is less than the weight of Block B.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates system acceleration a = (2.0×10)/(4.0 + 2.0) = 3.33 m/s²", "points": 2 },
+      { "criterion": "Calculates tension T = m_A a = 4.0(3.33) = 13.3 N", "points": 2 },
+      { "criterion": "Explains that Block B accelerates downward, so net force on B must be downward (m_B g - T > 0, hence T < m_B g)", "points": 2 }
+    ]
+  },
+  {
+    "year": 2022,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q3, Part (a)-(b)",
+    "points": 5,
+    "difficulty": "hard",
+    "question_text": "A student pulls a 5.0 kg box across a frictionless floor using a rope angled 37° above the horizontal with a tension of 25 N. (sin 37° = 0.60, cos 37° = 0.80, g = 10 m/s².)\n\n(a) Calculate the horizontal acceleration of the box.\n(b) Calculate the normal force exerted by the floor on the box.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Resolves horizontal force T cos 37° = 25(0.80) = 20 N and finds a_x = 20 / 5.0 = 4.0 m/s²", "points": 2 },
+      { "criterion": "Writes vertical equilibrium F_N + T sin 37° = mg", "points": 2 },
+      { "criterion": "Solves F_N = 50 - 15 = 35 N", "points": 1 }
+    ]
+  }
+]

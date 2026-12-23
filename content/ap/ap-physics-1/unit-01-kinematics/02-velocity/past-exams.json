@@ -1,0 +1,56 @@
+[
+  {
+    "year": 2022,
+    "points": 5,
+    "rubric": [
+      {
+        "points": 1,
+        "criterion": "Correct velocity for interval 1: +3.0 m/s"
+      },
+      {
+        "points": 2,
+        "criterion": "Correct velocity for interval 2 (0 m/s) and interval 3 (-4.0 m/s)"
+      },
+      {
+        "points": 1,
+        "criterion": "Correct average velocity over 9.0 s: 0 m/s (since Δx = 0)"
+      },
+      {
+        "points": 1,
+        "criterion": "Correct average speed over 9.0 s: 24.0 m / 9.0 s = 2.67 m/s"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "medium",
+    "diagram_url": null,
+    "question_ref": "Free Response Q1, Part (a)-(b)",
+    "question_text": "A laboratory cart moves along a straight horizontal track. Starting at x = 0 at t = 0, it moves at constant velocity to x = +12.0 m in 4.0 s, remains at rest for 2.0 s, and then moves at constant velocity back to x = 0 in 3.0 s.\n\n(a) Calculate the cart's velocity during each of the three time intervals.\n(b) Calculate the cart's average velocity and average speed over the entire 9.0 s trip."
+  },
+  {
+    "year": 2019,
+    "points": 6,
+    "rubric": [
+      {
+        "points": 2,
+        "criterion": "Expresses total time as t = d/v_1 + d/v_2 and total distance as 2d"
+      },
+      {
+        "points": 1,
+        "criterion": "Derives v_avg = 2 v_1 v_2 / (v_1 + v_2)"
+      },
+      {
+        "points": 1,
+        "criterion": "Evaluates numerically: 6.0 m/s"
+      },
+      {
+        "points": 2,
+        "criterion": "Explains clearly that the cyclist spends more time traveling at the slower speed (4.0 m/s) than at the faster speed (12.0 m/s), weighting the time-average toward 4.0 m/s"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "hard",
+    "diagram_url": null,
+    "question_ref": "Free Response Q4 (Qualitative/Quantitative)",
+    "question_text": "A cyclist rides uphill along a straight road of length d at a constant speed v_1 = 4.0 m/s, then immediately turns around and rides back downhill along the same distance d at a constant speed v_2 = 12.0 m/s.\n\n(a) Derive an expression for the cyclist's average speed for the entire round trip in terms of v_1 and v_2, and evaluate it numerically.\n(b) In a clear, coherent paragraph-length response, explain why the average speed is less than the arithmetic mean (8.0 m/s)."
+  }
+]

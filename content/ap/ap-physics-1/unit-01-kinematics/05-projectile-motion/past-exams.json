@@ -1,0 +1,56 @@
+[
+  {
+    "year": 2023,
+    "points": 6,
+    "rubric": [
+      {
+        "points": 1,
+        "criterion": "States both spheres strike the ground at the same time"
+      },
+      {
+        "points": 2,
+        "criterion": "Justifies using vertical kinematics: both start with v_y0 = 0, fall the same height H, and have the same vertical acceleration g"
+      },
+      {
+        "points": 1,
+        "criterion": "States Sphere X has the greater speed just before impact"
+      },
+      {
+        "points": 2,
+        "criterion": "Explains both have the same vertical speed v_y = √(2gH) at impact, while Sphere X also retains horizontal speed v_0, so v_X = √(v_0² + v_y²) > v_y"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "hard",
+    "diagram_url": null,
+    "question_ref": "Free Response Q4 (Paragraph-Length Response)",
+    "question_text": "Sphere X is launched horizontally from the top of a cliff of height H with initial speed v_0. At the exact same instant, an identical Sphere Y is released from rest from the same height H. Air resistance is negligible.\n\n(a) Which sphere strikes the level ground below first, or do they strike at the same time? Justify your answer.\n(b) Which sphere has the greater speed just before striking the ground? Explain your reasoning in a clear, coherent paragraph."
+  },
+  {
+    "year": 2022,
+    "points": 5,
+    "rubric": [
+      {
+        "points": 2,
+        "criterion": "Uses h = ½gt² to find time of flight t = √(2 × 1.25 / 10) = 0.50 s"
+      },
+      {
+        "points": 1,
+        "criterion": "Uses Δx = v_0 t to find horizontal range Δx = (4.0 m/s)(0.50 s) = 2.0 m"
+      },
+      {
+        "points": 1,
+        "criterion": "Explains time of flight is unchanged because vertical motion is independent of horizontal velocity"
+      },
+      {
+        "points": 1,
+        "criterion": "Explains horizontal range doubles to 4.0 m because Δx = v_0 t and v_0 doubled"
+      }
+    ],
+    "exam_type": "AP Physics 1",
+    "difficulty": "medium",
+    "diagram_url": null,
+    "question_ref": "Free Response Q2, Part (a)-(c)",
+    "question_text": "A small steel sphere rolls off the edge of a horizontal table of height h = 1.25 m with a horizontal speed of v_0 = 4.0 m/s. Use g = 10 m/s² and neglect air resistance.\n\n(a) Calculate the time it takes the sphere to reach the floor.\n(b) Calculate the horizontal distance from the base of the table where the sphere lands.\n(c) If the sphere instead rolled off the same table at 8.0 m/s, explain how the time of flight and horizontal landing distance would change."
+  }
+]

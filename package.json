@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start -p 3001",
     "lint": "eslint",
-    "sync": "node scripts/sync-content.mjs"
+    "sync": "node --env-file=.env.local scripts/sync-content.mjs",
+    "export": "node --env-file=.env.local scripts/export-content.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.9.0",

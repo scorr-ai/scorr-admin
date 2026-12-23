@@ -10,6 +10,7 @@ if (!supabaseUrl || !serviceRoleKey) {
   process.exit(1)
 }
 
+const forceReplace = process.argv.includes('--force')
 const supabase = createClient(supabaseUrl, serviceRoleKey)
 const CONTENT_ROOT = path.resolve(process.cwd(), 'content')
 
@@ -25,6 +26,108 @@ function listDirs(dirPath) {
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name)
     .sort()
+}
+
+async function syncProblems(lessonId, problems) {
+  if (!Array.isArray(problems)) return
+
+  if (forceReplace) {
+    await supabase.from('problems').delete().eq('lesson_id', lessonId)
+    if (problems.length === 0) return
+    const { error } = await supabase.from('problems').insert(
+      problems.map((p) => ({
+        lesson_id: lessonId,
+        question: p.question,
+        options: p.options,
+        correct_index: p.correct_index,
+        explanation: p.explanation ?? null,
+        difficulty: p.difficulty ?? 1,
+        concept: p.concept ?? null,
+      }))
+    )
+    if (error) throw error
+    return
+  }
+
+  // Non-destructive: only insert problems whose question text is not already in Supabase
+  const { data: existing, error: fetchErr } = await supabase
+    .from('problems')
+    .select('question')
+    .eq('lesson_id', lessonId)
+  if (fetchErr) throw fetchErr
+
+  const existingSet = new Set((existing ?? []).map((r) => r.question.trim()))
+  const toInsert = problems.filter((p) => !existingSet.has(String(p.question).trim()))
+
+  if (toInsert.length > 0) {
+    const { error } = await supabase.from('problems').insert(
+      toInsert.map((p) => ({
+        lesson_id: lessonId,
+        question: p.question,
+        options: p.options,
+        correct_index: p.correct_index,
+        explanation: p.explanation ?? null,
+        difficulty: p.difficulty ?? 1,
+        concept: p.concept ?? null,
+      }))
+    )
+    if (error) throw error
+  }
+}
+
+async function syncPastExams(lessonId, pastExams) {
+  if (!Array.isArray(pastExams)) return
+
+  if (forceReplace) {
+    await supabase.from('past_exam_questions').delete().eq('lesson_id', lessonId)
+    if (pastExams.length === 0) return
+    const { error } = await supabase.from('past_exam_questions').insert(
+      pastExams.map((q) => ({
+        lesson_id: lessonId,
+        year: q.year,
+        exam_type: q.exam_type ?? 'AP Physics 1',
+        question_ref: q.question_ref,
+        points: q.points ?? 4,
+        difficulty: q.difficulty ?? 'medium',
+        question_text: q.question_text,
+        diagram_url: q.diagram_url ?? null,
+        rubric: q.rubric ?? [],
+      }))
+    )
+    if (error) throw error
+    return
+  }
+
+  // Non-destructive: only insert FRQs whose (year, question_ref) is not already in Supabase
+  const { data: existing, error: fetchErr } = await supabase
+    .from('past_exam_questions')
+    .select('year, question_ref')
+    .eq('lesson_id', lessonId)
+  if (fetchErr) throw fetchErr
+
+  const existingKeys = new Set(
+    (existing ?? []).map((r) => `${r.year}::${r.question_ref.trim()}`)
+  )
+  const toInsert = pastExams.filter(
+    (q) => !existingKeys.has(`${q.year}::${String(q.question_ref).trim()}`)
+  )
+
+  if (toInsert.length > 0) {
+    const { error } = await supabase.from('past_exam_questions').insert(
+      toInsert.map((q) => ({
+        lesson_id: lessonId,
+        year: q.year,
+        exam_type: q.exam_type ?? 'AP Physics 1',
+        question_ref: q.question_ref,
+        points: q.points ?? 4,
+        difficulty: q.difficulty ?? 'medium',
+        question_text: q.question_text,
+        diagram_url: q.diagram_url ?? null,
+        rubric: q.rubric ?? [],
+      }))
+    )
+    if (error) throw error
+  }
 }
 
 async function syncLesson(unitId, lessonDir) {
@@ -54,50 +157,19 @@ async function syncLesson(unitId, lessonDir) {
 
   if (lessonErr) throw lessonErr
 
-  const problems = readJsonIfExists(path.join(lessonDir, 'problems.json'))
-  if (Array.isArray(problems)) {
-    await supabase.from('problems').delete().eq('lesson_id', lesson.id)
-    if (problems.length > 0) {
-      const { error } = await supabase.from('problems').insert(
-        problems.map((p) => ({
-          lesson_id: lesson.id,
-          question: p.question,
-          options: p.options,
-          correct_index: p.correct_index,
-          explanation: p.explanation ?? null,
-          difficulty: p.difficulty ?? 1,
-          concept: p.concept ?? null,
-        }))
-      )
-      if (error) throw error
-    }
-  }
-
-  const pastExams = readJsonIfExists(path.join(lessonDir, 'past-exams.json'))
-  if (Array.isArray(pastExams)) {
-    await supabase.from('past_exam_questions').delete().eq('lesson_id', lesson.id)
-    if (pastExams.length > 0) {
-      const { error } = await supabase.from('past_exam_questions').insert(
-        pastExams.map((q) => ({
-          lesson_id: lesson.id,
-          year: q.year,
-          exam_type: q.exam_type ?? 'AP Physics 1',
-          question_ref: q.question_ref,
-          points: q.points ?? 4,
-          difficulty: q.difficulty ?? 'medium',
-          question_text: q.question_text,
-          diagram_url: q.diagram_url ?? null,
-          rubric: q.rubric ?? [],
-        }))
-      )
-      if (error) throw error
-    }
-  }
+  await syncProblems(lesson.id, readJsonIfExists(path.join(lessonDir, 'problems.json')))
+  await syncPastExams(lesson.id, readJsonIfExists(path.join(lessonDir, 'past-exams.json')))
 
   console.log(`  Synced lesson ${meta.order_num}: ${meta.title}`)
 }
 
 async function main() {
+  console.log(
+    forceReplace
+      ? 'Running content sync (--force: overwriting problems & FRQs from local files)...'
+      : 'Running content sync (non-destructive: preserving existing problems & FRQs)...'
+  )
+
   for (const track of listDirs(CONTENT_ROOT)) {
     const trackDir = path.join(CONTENT_ROOT, track)
     for (const subjectSlug of listDirs(trackDir)) {

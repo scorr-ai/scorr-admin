@@ -1,0 +1,30 @@
+[
+  {
+    "year": 2022,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q1, Part (a)-(b)",
+    "points": 5,
+    "difficulty": "easy",
+    "question_text": "A 6.0 kg block is pulled up a rough ramp inclined at 30° above the horizontal by a rope parallel to the ramp with tension T = 50 N. The block moves at constant velocity up the ramp. (Use g = 10 m/s².)\n\n(a) List all forces acting on the block and state the direction of each force.\n(b) Calculate the magnitude of the normal force and the friction force acting on the block.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Identifies all 4 forces with correct directions: weight downward, normal perpendicular out of ramp, tension up the ramp, kinetic friction down the ramp", "points": 2 },
+      { "criterion": "Calculates F_N = mg cos 30° = 60(0.866) ≈ 52 N", "points": 1 },
+      { "criterion": "Sets up equilibrium along ramp: T = mg sin 30° + f_k and solves f_k = 50 - 30 = 20 N", "points": 2 }
+    ]
+  },
+  {
+    "year": 2020,
+    "exam_type": "AP Physics 1",
+    "question_ref": "Free Response Q3, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "medium",
+    "question_text": "A pendulum bob of mass m hangs from a light string of length L and is held at rest at an angle θ from the vertical by a horizontal force F_app.\n\n(a) Identify all forces acting on the bob and write equilibrium equations for the horizontal and vertical directions.\n(b) Derive an expression for F_app in terms of m, g, and θ.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Identifies weight mg downward, tension T along string, and F_app horizontally", "points": 1 },
+      { "criterion": "Writes T cos θ = mg and T sin θ = F_app", "points": 2 },
+      { "criterion": "Divides equations to obtain F_app = mg tan θ", "points": 1 }
+    ]
+  }
+]

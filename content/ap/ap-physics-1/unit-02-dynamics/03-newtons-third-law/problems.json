@@ -1,0 +1,132 @@
+[
+  {
+    "question": "A 1500 kg truck collides head-on with a 1000 kg car. During the collision, how does the magnitude of the force the truck exerts on the car compare to the force the car exerts on the truck?",
+    "options": [
+      "The truck exerts a greater force because it has more mass",
+      "The car exerts a greater force because it accelerates more",
+      "Both forces have the exact same magnitude",
+      "It depends on which vehicle was moving faster"
+    ],
+    "correct_index": 2,
+    "explanation": "By Newton's Third Law, F_(truck on car) and F_(car on truck) are an interaction pair and always have equal magnitude.",
+    "difficulty": 1,
+    "concept": "Newton's third law pairs"
+  },
+  {
+    "question": "A book rests at rest on a horizontal table. What is the Newton's Third Law reaction force to the gravitational force exerted by Earth on the book?",
+    "options": [
+      "The normal force of the table pushing up on the book",
+      "The normal force of the book pushing down on the table",
+      "The gravitational force exerted by the book pulling up on Earth",
+      "Air resistance on the book"
+    ],
+    "correct_index": 2,
+    "explanation": "Swap the two objects: Earth on book (gravity) ↔ book on Earth (gravity).",
+    "difficulty": 1,
+    "concept": "identifying third law pairs"
+  },
+  {
+    "question": "If Newton's Third Law forces are always equal and opposite, why don't they cancel each other out and prevent any object from accelerating?",
+    "options": [
+      "One force occurs slightly before the other",
+      "They act on two different objects",
+      "Friction breaks the symmetry",
+      "Only moving objects obey Newton's third law"
+    ],
+    "correct_index": 1,
+    "explanation": "To find the acceleration of Object A, you only sum forces acting ON Object A. Its third-law partner acts on Object B, so they never appear on the same FBD.",
+    "difficulty": 2,
+    "concept": "third law cancellation misconception"
+  },
+  {
+    "question": "A 60 kg astronaut pushes a 120 kg satellite with a force of 240 N in deep space. What is the magnitude of the astronaut's acceleration during the push?",
+    "options": [
+      "2.0 m/s²",
+      "4.0 m/s²",
+      "6.0 m/s²",
+      "0 m/s²"
+    ],
+    "correct_index": 1,
+    "explanation": "By Newton's Third Law, the satellite pushes back on the astronaut with 240 N. So a = F/m = 240 / 60 = 4.0 m/s².",
+    "difficulty": 2,
+    "concept": "third law + second law"
+  },
+  {
+    "question": "A horse pulls a heavy wagon forward and both accelerate forward. How does the force of the horse on the wagon compare to the force of the wagon on the horse?",
+    "options": [
+      "The horse pulls harder on the wagon than the wagon pulls on the horse",
+      "The wagon pulls harder on the horse because it is heavier",
+      "They are equal in magnitude and opposite in direction",
+      "The wagon exerts zero force until it starts moving"
+    ],
+    "correct_index": 2,
+    "explanation": "Even when accelerating, an interaction pair between horse and wagon is always equal in magnitude and opposite in direction. The horse accelerates forward because the ground pushes forward on the horse's hooves harder than the wagon pulls back.",
+    "difficulty": 2,
+    "concept": "accelerating third law pairs"
+  },
+  {
+    "question": "Earth exerts a gravitational force of 600 N downward on a student. What is the magnitude and direction of the gravitational force exerted by the student on Earth?",
+    "options": [
+      "0 N, because Earth is too massive",
+      "600 N upward",
+      "600 N downward",
+      "Much less than 1 N upward"
+    ],
+    "correct_index": 1,
+    "explanation": "Earth-on-student and student-on-Earth are a third-law gravitational pair, so the student pulls Earth upward with 600 N.",
+    "difficulty": 1,
+    "concept": "gravitational third law pair"
+  },
+  {
+    "question": "Block A (5.0 kg) and Block B (3.0 kg) are in contact on a frictionless surface. A 24 N horizontal force pushes Block A toward Block B. What is the magnitude of the force Block B exerts on Block A?",
+    "options": [
+      "24 N",
+      "15 N",
+      "9.0 N",
+      "3.0 N"
+    ],
+    "correct_index": 2,
+    "explanation": "System acceleration a = 24 / (5 + 3) = 3.0 m/s². On Block B: F_AonB = 3.0 × 3.0 = 9.0 N. By Newton's Third Law, F_BonA = 9.0 N.",
+    "difficulty": 2,
+    "concept": "contact force between blocks"
+  },
+  {
+    "question": "A person stands on a scale in an elevator accelerating downward. Which two forces form a Newton's Third Law pair?",
+    "options": [
+      "Gravity on the person and the scale's normal force on the person",
+      "The scale's normal force on the person and the person's normal force on the scale",
+      "Gravity on the person and the tension in the elevator cable",
+      "The person's weight and the elevator's acceleration"
+    ],
+    "correct_index": 1,
+    "explanation": "Scale-on-person (normal) and person-on-scale (normal) act on different objects and are the same type of force.",
+    "difficulty": 2,
+    "concept": "identifying third law pairs"
+  },
+  {
+    "question": "A swimmer pushes water backward with her hands and feet to propel herself forward. What force directly accelerates the swimmer forward?",
+    "options": [
+      "The force of the swimmer on the water",
+      "The force of the water pushing forward on the swimmer",
+      "The swimmer's internal muscle force",
+      "Gravity"
+    ],
+    "correct_index": 1,
+    "explanation": "Only external forces ON the swimmer can accelerate the swimmer. The swimmer pushes the water backward, and by Newton's Third Law the water pushes the swimmer forward.",
+    "difficulty": 1,
+    "concept": "propulsion third law"
+  },
+  {
+    "question": "A 2.0 kg block A rests on top of a 4.0 kg block B, which rests on a table (g = 10 m/s²). What is the magnitude of the normal force that Block B exerts on Block A, and what is its third-law partner?",
+    "options": [
+      "20 N upward; the 20 N downward normal force of A on B",
+      "60 N upward; the 60 N downward normal force of B on the table",
+      "20 N upward; Earth's 20 N downward pull on A",
+      "40 N upward; the 40 N downward normal force of A on B"
+    ],
+    "correct_index": 0,
+    "explanation": "Block A is in equilibrium, so Block B pushes up on A with 20 N. Its third-law partner is Block A pushing down on Block B with 20 N.",
+    "difficulty": 2,
+    "concept": "stacked blocks third law"
+  }
+]

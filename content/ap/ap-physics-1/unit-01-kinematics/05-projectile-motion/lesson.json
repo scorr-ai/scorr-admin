@@ -1,0 +1,8 @@
+{
+  "order_num": 5,
+  "title": "Projectile Motion",
+  "ap_topic": "1.E",
+  "sim_type": "projectile",
+  "estimated_minutes": 20,
+  "xp_reward": 30
+}

@@ -1,0 +1,8 @@
+{
+  "order_num": 3,
+  "title": "Acceleration",
+  "ap_topic": "1.C",
+  "sim_type": "acceleration-graph",
+  "estimated_minutes": 16,
+  "xp_reward": 20
+}

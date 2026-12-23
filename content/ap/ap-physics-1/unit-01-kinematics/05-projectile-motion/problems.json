@@ -1,0 +1,132 @@
+[
+  {
+    "concept": "projectile independence",
+    "options": [
+      "9.8 m/s² downward",
+      "0 m/s²",
+      "9.8 m/s² in the direction of motion",
+      "It depends on launch speed"
+    ],
+    "question": "A projectile is launched horizontally. What is its horizontal acceleration?",
+    "difficulty": 1,
+    "explanation": "Horizontal acceleration = 0 for all projectiles (ignoring air resistance). Only gravity acts, and gravity is vertical. The horizontal velocity stays constant throughout the flight.",
+    "correct_index": 1
+  },
+  {
+    "concept": "vector components",
+    "options": [
+      "20 m/s",
+      "10 m/s",
+      "17.3 m/s",
+      "11.5 m/s"
+    ],
+    "question": "A ball is launched at 30° above horizontal at 20 m/s. What is the initial vertical velocity?",
+    "difficulty": 1,
+    "explanation": "v_iy = v_i × sin θ = 20 × sin 30° = 20 × 0.5 = 10 m/s. The vertical component uses sine; horizontal uses cosine.",
+    "correct_index": 1
+  },
+  {
+    "concept": "projectile at peak",
+    "options": [
+      "Both horizontal and vertical velocity are zero",
+      "Only vertical velocity is zero",
+      "Only horizontal velocity is zero",
+      "Speed is at its maximum"
+    ],
+    "question": "At the highest point of a projectile's trajectory, which statement is correct?",
+    "difficulty": 1,
+    "explanation": "At the peak, only the vertical velocity = 0 (momentarily stopped rising). Horizontal velocity is unchanged throughout — it never goes to zero. Total speed is at its minimum (= v_x) at the peak.",
+    "correct_index": 1
+  },
+  {
+    "concept": "horizontal launch",
+    "options": [
+      "2 s",
+      "4 s",
+      "1.5 s",
+      "3 s"
+    ],
+    "question": "A ball is launched horizontally at 15 m/s from a 20 m cliff. How long does it take to land? (g = 10 m/s²)",
+    "difficulty": 2,
+    "explanation": "Use vertical: Δy = ½a_y t² → −20 = ½(−10)t² → t² = 4 → t = 2 s. Horizontal velocity (15 m/s) has no effect on how long gravity takes to pull the ball down 20 m.",
+    "correct_index": 0
+  },
+  {
+    "concept": "horizontal range",
+    "options": [
+      "30 m",
+      "20 m",
+      "15 m",
+      "60 m"
+    ],
+    "question": "Using the ball from the previous problem (15 m/s horizontal, 20 m cliff, t = 2 s), what is the horizontal range?",
+    "difficulty": 1,
+    "explanation": "Δx = v_ix × t = 15 × 2 = 30 m. This is a direct application of horizontal motion with constant velocity.",
+    "correct_index": 0
+  },
+  {
+    "concept": "vector components",
+    "options": [
+      "v_ix = v_iy = 28.3 m/s",
+      "v_ix = 34.6 m/s, v_iy = 20 m/s",
+      "v_ix = 20 m/s, v_iy = 34.6 m/s",
+      "v_ix = v_iy = 40 m/s"
+    ],
+    "question": "A ball is launched at 40 m/s at 45°. What are the horizontal and vertical components of initial velocity?",
+    "difficulty": 1,
+    "explanation": "At 45°: v_ix = 40 cos 45° = 40 × 0.707 ≈ 28.3 m/s; v_iy = 40 sin 45° = 28.3 m/s. At 45° both components are equal.",
+    "correct_index": 0
+  },
+  {
+    "concept": "projectile independence",
+    "options": [
+      "The dropped ball",
+      "The launched ball",
+      "They hit at exactly the same time",
+      "It depends on the height"
+    ],
+    "question": "Two balls are released simultaneously from the same height — one dropped straight down, one launched horizontally at 20 m/s. Which hits the ground first?",
+    "difficulty": 2,
+    "explanation": "Both experience identical vertical acceleration (gravity). Horizontal motion is independent of vertical motion. They hit at exactly the same time — one of the most counterintuitive results in kinematics, but experimentally verified.",
+    "correct_index": 2
+  },
+  {
+    "concept": "range symmetry",
+    "options": [
+      "60° has greater range",
+      "30° has greater range",
+      "They have equal range",
+      "Cannot determine without knowing speed"
+    ],
+    "question": "A projectile launched at 60° and one launched at 30° at the same speed from flat ground. How do their ranges compare?",
+    "difficulty": 3,
+    "explanation": "R = v² sin(2θ) / g. For 60°: sin(120°) = sin(60°). For 30°: sin(60°). They are equal. Complementary launch angles (summing to 90°) always give equal range on flat ground.",
+    "correct_index": 2
+  },
+  {
+    "concept": "angled launch",
+    "options": [
+      "(a) 15 m/s, (b) 1.5 s, (c) 11.25 m",
+      "(a) 20 m/s, (b) 2 s, (c) 20 m",
+      "(a) 15 m/s, (b) 1.5 s, (c) 22.5 m",
+      "(a) 20 m/s, (b) 1.5 s, (c) 11.25 m"
+    ],
+    "question": "[FRQ] A soccer ball is kicked at 25 m/s at 37° above horizontal on flat ground. (a) Find the initial vertical velocity. (b) Find the time to reach maximum height. (c) Find the maximum height. (g = 10 m/s², sin 37° = 0.6, cos 37° = 0.8)",
+    "difficulty": 2,
+    "explanation": "(a) v_iy = 25 × 0.6 = 15 m/s. (b) At peak v_fy = 0: 0 = 15 − 10t → t = 1.5 s. (c) Δy = v_iy·t + ½a_y·t² = 15(1.5) + ½(−10)(2.25) = 22.5 − 11.25 = 11.25 m.",
+    "correct_index": 0
+  },
+  {
+    "concept": "full projectile motion",
+    "options": [
+      "(a) 3.2 s, (b) 38.4 m",
+      "(a) 2 s, (b) 24 m",
+      "(a) 3.2 s, (b) 24 m",
+      "(a) 1.6 s, (b) 38.4 m"
+    ],
+    "question": "[FRQ] A ball is launched at 20 m/s at 53° from flat ground. Find (a) total time of flight and (b) horizontal range. (g = 10 m/s², sin 53° = 0.8, cos 53° = 0.6)",
+    "difficulty": 3,
+    "explanation": "v_iy = 20 × 0.8 = 16 m/s; v_ix = 20 × 0.6 = 12 m/s. (a) At landing Δy = 0: 0 = 16t − 5t² → t(16−5t) = 0 → t = 3.2 s. (b) Δx = v_ix × t = 12 × 3.2 = 38.4 m.",
+    "correct_index": 0
+  }
+]

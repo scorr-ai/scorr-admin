@@ -1,10 +1,7 @@
 # Position, Displacement & Distance
 **AP Physics 1 — Unit 1: Kinematics | College Board Topic 1.A**
-*Estimated time: 15 minutes | XP reward: 20*
 
----
-
-## What this lesson covers
+Kinematics is the study of how things move — not *why* they move (that's Newton's job), but how we describe and measure motion.
 
 By the end of this lesson you will be able to:
 - Define position, distance, and displacement correctly
@@ -131,11 +128,3 @@ Answer these without looking:
 ---
 
 That's it for this lesson. Simple — but the foundation for everything in Unit 1.
-
----
-
-## Connection to Other Lessons
-
-- **Lesson 2:** Velocity uses displacement ($\Delta x$), not distance — same scalar/vector distinction applies
-- **Lesson 4:** Kinematic equations use displacement ($\Delta x$) as the position variable
-- **Lesson 5:** Projectile motion tracks separate displacements in $x$ and $y$ directions

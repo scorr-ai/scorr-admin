@@ -1,0 +1,132 @@
+[
+  {
+    "question": "A hockey puck slides across frictionless ice at a constant velocity of 12 m/s east. What is the net horizontal force acting on the puck?",
+    "options": [
+      "12 N east",
+      "Greater than 0 N east",
+      "0 N",
+      "Depends on the puck's mass"
+    ],
+    "correct_index": 2,
+    "explanation": "Constant velocity means a = 0, so by Newton's First/Second Law, ΣF = ma = 0 N.",
+    "difficulty": 1,
+    "concept": "Newton's first law"
+  },
+  {
+    "question": "A 60 kg person stands on a scale in an elevator accelerating upward at 2.0 m/s² (use g = 10 m/s²). What does the scale read?",
+    "options": [
+      "480 N",
+      "600 N",
+      "720 N",
+      "120 N"
+    ],
+    "correct_index": 2,
+    "explanation": "F_N - mg = ma → F_N = m(g + a) = 60(10 + 2.0) = 720 N.",
+    "difficulty": 2,
+    "concept": "elevator normal force"
+  },
+  {
+    "question": "A net force F gives a mass m an acceleration a. If the net force is doubled to 2F and the mass is halved to m/2, what is the new acceleration?",
+    "options": [
+      "a",
+      "2a",
+      "4a",
+      "a/2"
+    ],
+    "correct_index": 2,
+    "explanation": "a_new = (2F) / (m/2) = 4(F/m) = 4a.",
+    "difficulty": 2,
+    "concept": "Newton's second law scaling"
+  },
+  {
+    "question": "A 4.0 kg block on a frictionless horizontal table is connected by a light string over a frictionless pulley to a hanging 1.0 kg block (g = 10 m/s²). What is the acceleration of the system?",
+    "options": [
+      "2.0 m/s²",
+      "2.5 m/s²",
+      "8.0 m/s²",
+      "10 m/s²"
+    ],
+    "correct_index": 0,
+    "explanation": "F_net = m_hanging × g = 10 N. Total mass = 4.0 + 1.0 = 5.0 kg. a = 10 / 5.0 = 2.0 m/s².",
+    "difficulty": 2,
+    "concept": "modified Atwood machine"
+  },
+  {
+    "question": "In an Atwood machine with a 2.0 kg mass and a 6.0 kg mass hanging on opposite sides of a frictionless pulley (g = 10 m/s²), what is the tension in the string?",
+    "options": [
+      "20 N",
+      "30 N",
+      "40 N",
+      "60 N"
+    ],
+    "correct_index": 1,
+    "explanation": "a = (60 - 20)/(6 + 2) = 5.0 m/s². On the 2.0 kg mass: T - 20 = 2.0(5.0) → T = 30 N.",
+    "difficulty": 3,
+    "concept": "Atwood machine tension"
+  },
+  {
+    "question": "An elevator is moving UPWARD while slowing down at 3.0 m/s². For a 50 kg passenger (g = 10 m/s²), what is the normal force from the floor?",
+    "options": [
+      "650 N",
+      "500 N",
+      "350 N",
+      "150 N"
+    ],
+    "correct_index": 2,
+    "explanation": "Moving upward and slowing down means acceleration is DOWNWARD (a = -3.0 m/s²). F_N = m(g - 3.0) = 50(7.0) = 350 N.",
+    "difficulty": 2,
+    "concept": "elevator acceleration direction"
+  },
+  {
+    "question": "Two forces act on a 3.0 kg object: 12 N east and 5.0 N north. What is the magnitude of the object's acceleration?",
+    "options": [
+      "5.7 m/s²",
+      "4.3 m/s²",
+      "2.3 m/s²",
+      "13 m/s²"
+    ],
+    "correct_index": 1,
+    "explanation": "Net force = √(12² + 5²) = 13 N. Acceleration a = 13 / 3.0 ≈ 4.3 m/s².",
+    "difficulty": 2,
+    "concept": "2D net force"
+  },
+  {
+    "question": "A 4.0 kg block slides down a frictionless 30° incline (g = 10 m/s², sin 30° = 0.50). What is its acceleration down the incline?",
+    "options": [
+      "10 m/s²",
+      "8.7 m/s²",
+      "5.0 m/s²",
+      "2.5 m/s²"
+    ],
+    "correct_index": 2,
+    "explanation": "Along a frictionless incline, F_net = mg sin θ = ma → a = g sin θ = 10(0.50) = 5.0 m/s².",
+    "difficulty": 1,
+    "concept": "frictionless incline acceleration"
+  },
+  {
+    "question": "Three blocks of masses 1.0 kg, 2.0 kg, and 3.0 kg are connected in a line by light strings on a frictionless table and pulled with a 24 N force on the 3.0 kg block. What is the acceleration of the 1.0 kg block?",
+    "options": [
+      "4.0 m/s²",
+      "8.0 m/s²",
+      "12 m/s²",
+      "24 m/s²"
+    ],
+    "correct_index": 0,
+    "explanation": "All blocks share the same acceleration: a = F_net / m_total = 24 / (1 + 2 + 3) = 4.0 m/s².",
+    "difficulty": 2,
+    "concept": "connected blocks"
+  },
+  {
+    "question": "A skydiver reaches terminal velocity and falls downward at a constant speed of 55 m/s. What is the net force on the skydiver?",
+    "options": [
+      "Equal to mg downward",
+      "Equal to mg upward",
+      "Zero",
+      "Greater than mg"
+    ],
+    "correct_index": 2,
+    "explanation": "Terminal velocity means constant velocity (a = 0), so upward air drag balances downward gravity and ΣF = 0.",
+    "difficulty": 1,
+    "concept": "dynamic equilibrium"
+  }
+]
