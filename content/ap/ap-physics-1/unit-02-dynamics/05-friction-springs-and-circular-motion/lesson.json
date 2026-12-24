@@ -2,7 +2,7 @@
   "order_num": 5,
   "title": "Friction, Springs & Circular Motion",
   "ap_topic": "2.E",
-  "sim_type": null,
+  "sim_type": "circular-motion",
   "estimated_minutes": 20,
   "xp_reward": 25
 }

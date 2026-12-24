@@ -2,7 +2,7 @@
   "order_num": 2,
   "title": "Forces & Free-Body Diagrams",
   "ap_topic": "2.B",
-  "sim_type": null,
+  "sim_type": "incline-fbd",
   "estimated_minutes": 15,
   "xp_reward": 20
 }

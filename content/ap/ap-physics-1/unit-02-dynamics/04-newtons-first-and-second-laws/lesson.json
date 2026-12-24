@@ -2,7 +2,7 @@
   "order_num": 4,
   "title": "Newton's First & Second Laws",
   "ap_topic": "2.D",
-  "sim_type": null,
+  "sim_type": "atwood-machine",
   "estimated_minutes": 18,
   "xp_reward": 25
 }

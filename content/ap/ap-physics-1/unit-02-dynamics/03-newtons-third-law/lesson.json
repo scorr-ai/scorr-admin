@@ -2,7 +2,7 @@
   "order_num": 3,
   "title": "Newton's Third Law",
   "ap_topic": "2.C",
-  "sim_type": null,
+  "sim_type": "third-law-push",
   "estimated_minutes": 15,
   "xp_reward": 20
 }

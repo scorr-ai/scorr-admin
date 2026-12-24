@@ -30,6 +30,11 @@ const SIM_OPTIONS = [
   { value: 'velocity-graph', label: 'velocity-graph — Velocity vs Time' },
   { value: 'acceleration-graph', label: 'acceleration-graph — Acceleration vs Time' },
   { value: 'projectile', label: 'projectile — 2D Projectile Motion' },
+  { value: 'center-of-mass', label: 'center-of-mass — Center of Mass Explorer' },
+  { value: 'incline-fbd', label: 'incline-fbd — Inclined Plane FBD' },
+  { value: 'third-law-push', label: 'third-law-push — Newton\'s 3rd Law Push' },
+  { value: 'atwood-machine', label: 'atwood-machine — Atwood Machine' },
+  { value: 'circular-motion', label: 'circular-motion — Uniform Circular Motion' },
 ]
 
 export function LessonEditor({
