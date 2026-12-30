@@ -43,21 +43,36 @@ async function syncProblems(lessonId, problems) {
         explanation: p.explanation ?? null,
         difficulty: p.difficulty ?? 1,
         concept: p.concept ?? null,
+        hints: p.hints ?? [],
+        mistake_type: p.mistake_type ?? null,
       }))
     )
     if (error) throw error
     return
   }
 
-  // Non-destructive: only insert problems whose question text is not already in Supabase
+  // Non-destructive: insert new problems and backfill hints/mistake_type on matching questions
   const { data: existing, error: fetchErr } = await supabase
     .from('problems')
-    .select('question')
+    .select('id, question, hints, mistake_type')
     .eq('lesson_id', lessonId)
   if (fetchErr) throw fetchErr
 
-  const existingSet = new Set((existing ?? []).map((r) => r.question.trim()))
-  const toInsert = problems.filter((p) => !existingSet.has(String(p.question).trim()))
+  const existingMap = new Map((existing ?? []).map((r) => [r.question.trim(), r]))
+  const toInsert = problems.filter((p) => !existingMap.has(String(p.question).trim()))
+
+  for (const p of problems) {
+    const match = existingMap.get(String(p.question).trim())
+    if (match && (Array.isArray(p.hints) || p.mistake_type)) {
+      await supabase
+        .from('problems')
+        .update({
+          hints: p.hints ?? match.hints ?? [],
+          mistake_type: p.mistake_type ?? match.mistake_type ?? null,
+        })
+        .eq('id', match.id)
+    }
+  }
 
   if (toInsert.length > 0) {
     const { error } = await supabase.from('problems').insert(
@@ -69,6 +84,8 @@ async function syncProblems(lessonId, problems) {
         explanation: p.explanation ?? null,
         difficulty: p.difficulty ?? 1,
         concept: p.concept ?? null,
+        hints: p.hints ?? [],
+        mistake_type: p.mistake_type ?? null,
       }))
     )
     if (error) throw error

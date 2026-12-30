@@ -1,6 +1,11 @@
 [
   {
     "concept": "displacement vs distance",
+    "mistake_type": "Distance vs. displacement mix-up: distance adds every step, displacement only compares start and finish",
+    "hints": [
+      "Ask yourself: does displacement care about the total path, or only where you started and ended?",
+      "Take east as positive: x_i = 0, then +8 m east, then -3 m west. Compute Δx = x_f - x_i."
+    ],
     "options": [
       "5 m east",
       "11 m east",
@@ -14,6 +19,11 @@
   },
   {
     "concept": "scalar vs vector",
+    "mistake_type": "Scalar vs. vector confusion: scalars have magnitude only, vectors require direction",
+    "hints": [
+      "Which of the four choices never needs a direction like 'east' or a +/- sign?",
+      "Think of a car odometer — it measures total path length without direction."
+    ],
     "options": [
       "Displacement",
       "Velocity",
@@ -27,6 +37,11 @@
   },
   {
     "concept": "displacement calculation",
+    "mistake_type": "Sign-error on negative start: subtracting a negative x_i adds to Δx (x_f - (-4) = x_f + 4)",
+    "hints": [
+      "Write out Δx = x_f - x_i carefully before plugging in the numbers.",
+      "Substitute x_f = +7 and x_i = -4: Δx = 7 - (-4)."
+    ],
     "options": [
       "+11 m",
       "+3 m",
@@ -40,6 +55,11 @@
   },
   {
     "concept": "displacement vs distance",
+    "mistake_type": "Loop-return trap: returning to the starting point makes displacement 0 m even when distance is 400 m",
+    "hints": [
+      "Where is the runner at the end of one full lap compared to where she started?",
+      "Since x_f = x_i, plug that into Δx = x_f - x_i."
+    ],
     "options": [
       "400 m",
       "0 m",
@@ -53,6 +73,11 @@
   },
   {
     "concept": "displacement calculation",
+    "mistake_type": "Reversed subtraction order: always do final minus initial (x_f - x_i), not x_i - x_f",
+    "hints": [
+      "Check the direction of motion: from +10 to -30 is moving in the negative direction.",
+      "Compute Δx = x_f - x_i = (-30) - (+10)."
+    ],
     "options": [
       "−40 m",
       "40 m",
@@ -66,6 +91,11 @@
   },
   {
     "concept": "displacement properties",
+    "mistake_type": "Vector sign rule: displacement is a vector, so it can be negative, zero, or positive",
+    "hints": [
+      "Remember that distance is always positive, while displacement includes direction.",
+      "If you walk backward past the origin, what sign does Δx have?"
+    ],
     "options": [
       "Displacement equals distance traveled",
       "Displacement can be negative",
@@ -79,6 +109,11 @@
   },
   {
     "concept": "displacement interpretation",
+    "mistake_type": "Zero-displacement misconception: Δx = 0 means x_f = x_i, not that the object stayed still",
+    "hints": [
+      "Think about a round trip to school and back home.",
+      "If Δx = x_f - x_i = 0, what must be true about x_f and x_i?"
+    ],
     "options": [
       "The object did not move",
       "The object returned to its starting position",
@@ -92,6 +127,11 @@
   },
   {
     "concept": "2D displacement",
+    "mistake_type": "Adding perpendicular vectors directly: north + east forms a right triangle, use Pythagoras",
+    "hints": [
+      "Sketch 6 km north followed by 8 km east — what shape do they form?",
+      "Use the Pythagorean theorem: |Δr| = √(6² + 8²)."
+    ],
     "options": [
       "14 km",
       "10 km",
@@ -105,6 +145,11 @@
   },
   {
     "concept": "distance and displacement",
+    "mistake_type": "Subtracting instead of adding for distance: distance always adds every leg positively",
+    "hints": [
+      "For (a) total distance, add all three lengths without minus signs.",
+      "For (b) displacement, take east as + and west as -: +12 - 5 - 3."
+    ],
     "options": [
       "(a) 20 m, (b) 4 m east",
       "(a) 20 m, (b) 14 m east",
@@ -118,6 +163,11 @@
   },
   {
     "concept": "distance and displacement",
+    "mistake_type": "Multi-leg distance error: compute |x_1 - x_i| + |x_f - x_1| for distance, and x_f - x_i for displacement",
+    "hints": [
+      "Break distance into two legs: from +2 to -6 is 8 m, and from -6 to +4 is 10 m.",
+      "For displacement, ignore the middle stop at -6 and just compute x_f - x_i = 4 - 2."
+    ],
     "options": [
       "Distance = 18 m, Displacement = +2 m",
       "Distance = 10 m, Displacement = +2 m",
