@@ -1,7 +1,7 @@
 -- Unit 2 Lesson 6: Universal Gravitation & Orbits (AP Physics 1 Topic 2.6)
 -- Idempotent seed script: safe to run multiple times in Supabase SQL Editor.
 
-DO $$
+DO $do$
 DECLARE
   v_unit_id uuid;
   v_lesson_id uuid;
@@ -187,4 +187,4 @@ Because $m$ cancels in $\frac{GMm}{r^2} = \frac{mv^2}{r}$, orbital speed $v = \s
         'Zero-gravity misconception: confused zero normal force with zero gravity'
       );
   END IF;
-END $$;
+END $do$;
