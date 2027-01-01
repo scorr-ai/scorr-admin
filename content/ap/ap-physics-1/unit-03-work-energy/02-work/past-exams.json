@@ -1,0 +1,17 @@
+[
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 1, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "medium",
+    "question_text": "A 5.0 kg block initially at rest on a horizontal floor is pulled 4.0 m east by a 25 N tension force directed at 37° above the horizontal (cos 37° = 0.80). A constant kinetic friction force of 8.0 N opposes the motion.\n(a) Calculate the work done on the block by the tension force and by kinetic friction.\n(b) Using the Work-Energy Theorem, calculate the final speed of the block after moving 4.0 m.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates W_T = 25 * 4.0 * 0.80 = +80 J", "points": 1 },
+      { "criterion": "Calculates W_f = -8.0 * 4.0 = -32 J", "points": 1 },
+      { "criterion": "Computes W_net = 80 - 32 = +48 J and sets W_net = 1/2 m v_f^2", "points": 1 },
+      { "criterion": "Solves for v_f = sqrt(96 / 5.0) = 4.4 m/s", "points": 1 }
+    ]
+  }
+]

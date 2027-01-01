@@ -1,0 +1,72 @@
+[
+  {
+    "question": "A 2.0 kg ball is dropped from rest from a height of 5.0 m (g = 10 m/s², ignore air resistance). What is its speed just before hitting the ground?",
+    "options": ["5.0 m/s", "10 m/s", "20 m/s", "50 m/s"],
+    "correct_index": 1,
+    "explanation": "By conservation of mechanical energy, mgh = ½mv² → v = √(2gh) = √(2 × 10 × 5.0) = √100 = 10 m/s.",
+    "difficulty": 1,
+    "concept": "conservation of mechanical energy",
+    "hints": [
+      "Set initial gravitational potential energy mgh equal to final kinetic energy ½mv².",
+      "Mass cancels: v = √(2gh)."
+    ],
+    "mistake_type": "Forgot square root in v = sqrt(2gh)"
+  },
+  {
+    "question": "Block A (mass m) and Block B (mass 3m) are released from rest at the top of identical frictionless curved ramps of height h. How do their speeds at the bottom compare?",
+    "options": [
+      "v_B = 3 v_A",
+      "v_B = √3 v_A",
+      "v_A = v_B",
+      "v_A = 3 v_B"
+    ],
+    "correct_index": 2,
+    "explanation": "In mgh = ½mv², mass cancels out, giving v = √(2gh) for both blocks regardless of mass.",
+    "difficulty": 2,
+    "concept": "mass independence in energy conservation",
+    "hints": [
+      "Write mgh = ½mv² for each block.",
+      "Does mass m remain in the equation for v?"
+    ],
+    "mistake_type": "Thought heavier objects reach greater speed on a frictionless ramp"
+  },
+  {
+    "question": "A 4.0 kg sled starts from rest at height 5.0 m (g = 10 m/s²) and reaches the bottom with 120 J of kinetic energy. How much mechanical energy was dissipated by friction?",
+    "options": ["80 J", "120 J", "200 J", "320 J"],
+    "correct_index": 0,
+    "explanation": "Initial mechanical energy is U_i = mgh = 4.0 × 10 × 5.0 = 200 J. Final is 120 J, so 200 − 120 = 80 J was dissipated by friction.",
+    "difficulty": 2,
+    "concept": "energy dissipation by friction",
+    "hints": [
+      "Compute initial potential energy U_i = mgh.",
+      "Subtract final kinetic energy K_f from U_i."
+    ],
+    "mistake_type": "Confused remaining kinetic energy with energy lost to friction"
+  },
+  {
+    "question": "A motor lifts a 50 kg crate vertically by 6.0 m at constant speed in 10 s (g = 10 m/s²). What average power does the motor deliver?",
+    "options": ["30 W", "300 W", "3,000 W", "30,000 W"],
+    "correct_index": 1,
+    "explanation": "Work done = mgh = 50 × 10 × 6.0 = 3,000 J. Average power P = W / Δt = 3,000 / 10 = 300 W.",
+    "difficulty": 1,
+    "concept": "average power",
+    "hints": [
+      "First find work W = mgh = ΔU_g.",
+      "Divide work by time Δt = 10 s."
+    ],
+    "mistake_type": "Reported work (3,000 J) instead of dividing by time for power"
+  },
+  {
+    "question": "A car cruises at a constant 20 m/s on a level highway while overcoming 600 N of drag. What power must the engine deliver to the wheels?",
+    "options": ["30 W", "620 W", "12,000 W", "24,000 W"],
+    "correct_index": 2,
+    "explanation": "At constant velocity, forward force equals drag (F = 600 N), so instantaneous power P = Fv = 600 × 20 = 12,000 W.",
+    "difficulty": 2,
+    "concept": "instantaneous power P = Fv",
+    "hints": [
+      "At constant velocity, driving force equals drag force (600 N).",
+      "Use P = F v."
+    ],
+    "mistake_type": "Divided F by v instead of using P = Fv"
+  }
+]

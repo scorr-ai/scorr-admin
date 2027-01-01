@@ -1,0 +1,17 @@
+[
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 1, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "medium",
+    "question_text": "A 1.5 kg block is pressed against a horizontal ideal spring (k = 600 N/m), compressing it by 0.20 m from equilibrium.\n(a) Calculate the elastic potential energy stored in the block-spring system.\n(b) A student claims that if the spring is instead stretched by 0.20 m, the stored potential energy would have the opposite sign. Is the student correct? Justify your answer.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Applies U_s = 1/2 k x^2 with k = 600 N/m and x = 0.20 m", "points": 1 },
+      { "criterion": "Calculates U_s = 0.5 * 600 * 0.04 = 12 J", "points": 1 },
+      { "criterion": "States the student is NOT correct", "points": 1 },
+      { "criterion": "Justifies using x^2 >= 0 so both compression (-x) and stretch (+x) store +12 J", "points": 1 }
+    ]
+  }
+]

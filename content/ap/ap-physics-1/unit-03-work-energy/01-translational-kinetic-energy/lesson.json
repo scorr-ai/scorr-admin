@@ -1,0 +1,8 @@
+{
+  "order_num": 1,
+  "title": "Translational Kinetic Energy",
+  "ap_topic": "3.1",
+  "sim_type": "kinetic-energy",
+  "estimated_minutes": 7,
+  "xp_reward": 25
+}

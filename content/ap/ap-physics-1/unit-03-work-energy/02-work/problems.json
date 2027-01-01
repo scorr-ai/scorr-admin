@@ -1,0 +1,67 @@
+[
+  {
+    "question": "A worker pulls a crate 6.0 m across a floor with a 30 N rope angled at 60° above the horizontal. How much work does the rope do on the crate?",
+    "options": ["90 J", "156 J", "180 J", "360 J"],
+    "correct_index": 0,
+    "explanation": "W = F d cos θ = 30 × 6.0 × cos 60° = 180 × 0.5 = 90 J.",
+    "difficulty": 1,
+    "concept": "work at an angle",
+    "hints": [
+      "Use W = F d cos θ with θ = 60°.",
+      "Remember cos 60° = 0.5."
+    ],
+    "mistake_type": "Multiplied F × d without cos θ"
+  },
+  {
+    "question": "A satellite moves in a circular orbit at constant speed around Earth. How much work does Earth's gravitational force do on the satellite during one quarter-orbit?",
+    "options": ["Positive work", "Negative work", "Zero work", "Depends on the satellite's mass"],
+    "correct_index": 2,
+    "explanation": "In a circular orbit, gravity points radially inward while instantaneous displacement is tangent to the circle (θ = 90°), so W = F d cos 90° = 0 J.",
+    "difficulty": 2,
+    "concept": "zero work perpendicular force",
+    "hints": [
+      "What is the angle between inward gravity and the tangent velocity/displacement?",
+      "Evaluate cos 90° in W = F d cos θ."
+    ],
+    "mistake_type": "Thought any nonzero force on a moving object must do work"
+  },
+  {
+    "question": "A 4.0 kg box slides 5.0 m east across a rough floor while kinetic friction exerts a 12 N force west. What is the work done by friction?",
+    "options": ["+60 J", "+20 J", "−20 J", "−60 J"],
+    "correct_index": 3,
+    "explanation": "Friction points opposite to displacement (θ = 180°), so W_f = (12)(5.0) cos 180° = −60 J.",
+    "difficulty": 1,
+    "concept": "negative work by friction",
+    "hints": [
+      "Friction points west while displacement is east, so θ = 180°.",
+      "cos 180° = −1."
+    ],
+    "mistake_type": "Dropped the negative sign for opposing force (θ = 180°)"
+  },
+  {
+    "question": "Net work of +75 J is done on a 6.0 kg cart that starts from rest. What is the cart's final speed?",
+    "options": ["3.5 m/s", "5.0 m/s", "12.5 m/s", "25 m/s"],
+    "correct_index": 1,
+    "explanation": "By the Work-Energy Theorem, W_net = ΔK = ½mv_f² − 0 → 75 = ½(6.0)v_f² = 3.0 v_f² → v_f² = 25 → v_f = 5.0 m/s.",
+    "difficulty": 2,
+    "concept": "work-energy theorem",
+    "hints": [
+      "Set W_net = ½mv_f² − ½mv_i² with v_i = 0.",
+      "Solve 75 = 3.0 v_f², then take the square root."
+    ],
+    "mistake_type": "Forgot square root when solving for speed from W_net = ΔK"
+  },
+  {
+    "question": "A force F(x) pushes a block from x = 0 to x = 4.0 m, increasing linearly from 0 N to 10 N. How much work does the force do?",
+    "options": ["10 J", "20 J", "40 J", "80 J"],
+    "correct_index": 1,
+    "explanation": "Work is the area under the F–x graph. A triangle with base 4.0 m and height 10 N has area ½(4.0)(10) = 20 J.",
+    "difficulty": 2,
+    "concept": "area under F-x graph",
+    "hints": [
+      "Work equals the area under the Force vs. Position graph.",
+      "A linearly increasing force from 0 to 10 N forms a triangle: Area = ½ × base × height."
+    ],
+    "mistake_type": "Used rectangle area F_max × d instead of triangle area ½ F_max × d"
+  }
+]

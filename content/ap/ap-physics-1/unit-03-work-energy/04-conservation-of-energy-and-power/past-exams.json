@@ -1,0 +1,17 @@
+[
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 1, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "medium",
+    "question_text": "A 2.0 kg block is released from rest at the top of a rough ramp of vertical height h = 4.0 m (g = 10 m/s²). At the bottom of the ramp, the block's speed is 6.0 m/s.\n(a) Calculate the initial mechanical energy of the block-Earth system and the final kinetic energy at the bottom.\n(b) Calculate the work done by friction on the block as it slides down the ramp.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates U_i = mgh = 2.0 * 10 * 4.0 = 80 J", "points": 1 },
+      { "criterion": "Calculates K_f = 1/2 m v^2 = 0.5 * 2.0 * 36 = 36 J", "points": 1 },
+      { "criterion": "Applies E_i + W_f = E_f (or W_f = K_f - U_i)", "points": 1 },
+      { "criterion": "Determines W_f = 36 - 80 = -44 J (with negative sign)", "points": 1 }
+    ]
+  }
+]

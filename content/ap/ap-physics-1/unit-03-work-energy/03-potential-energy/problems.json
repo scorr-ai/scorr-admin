@@ -1,0 +1,72 @@
+[
+  {
+    "question": "A 3.0 kg textbook is lifted from a desk at y = 0.8 m to a shelf at y = 2.8 m (g = 10 m/s²). What is the change in gravitational potential energy ΔU_g of the book-Earth system?",
+    "options": ["+24 J", "+60 J", "+84 J", "−60 J"],
+    "correct_index": 1,
+    "explanation": "ΔU_g = m g Δy = 3.0 × 10 × (2.8 − 0.8) = 30 × 2.0 = +60 J.",
+    "difficulty": 1,
+    "concept": "gravitational potential energy",
+    "hints": [
+      "Use ΔU_g = m g (y_f − y_i).",
+      "Δy = 2.8 − 0.8 = 2.0 m."
+    ],
+    "mistake_type": "Used final height 2.8 m instead of Δy = 2.0 m"
+  },
+  {
+    "question": "An ideal spring with spring constant k = 500 N/m is compressed by 0.20 m from its relaxed length. How much elastic potential energy is stored in the spring?",
+    "options": ["−10 J", "10 J", "50 J", "100 J"],
+    "correct_index": 1,
+    "explanation": "U_s = ½ k x² = 0.5 × 500 × (−0.20)² = 250 × 0.04 = +10 J.",
+    "difficulty": 1,
+    "concept": "elastic potential energy",
+    "hints": [
+      "Use U_s = ½ k x².",
+      "Compressing gives x = −0.20 m, and (−0.20)² = +0.04."
+    ],
+    "mistake_type": "Forgot to square x or made U_s negative for compression"
+  },
+  {
+    "question": "If the stretch of an ideal spring is doubled from x to 2x, by what factor does the stored elastic potential energy change?",
+    "options": ["2×", "4×", "8×", "16×"],
+    "correct_index": 1,
+    "explanation": "Since U_s = ½kx² is proportional to x², doubling x increases U_s by 2² = 4×.",
+    "difficulty": 2,
+    "concept": "spring energy x^2 scaling",
+    "hints": [
+      "Compare ½k(2x)² to ½kx².",
+      "2² = 4."
+    ],
+    "mistake_type": "Assumed spring energy scales linearly with x"
+  },
+  {
+    "question": "A student defines their system as ONLY a falling ball (excluding Earth). How should the student account for Earth's gravitational pull?",
+    "options": [
+      "As gravitational potential energy U_g inside the system",
+      "As external work done by gravity on the ball",
+      "As elastic potential energy",
+      "Gravity cancels out and does zero work"
+    ],
+    "correct_index": 1,
+    "explanation": "Potential energy requires at least two interacting objects in the system. Without Earth in the system, gravity is an external force that does work on the ball.",
+    "difficulty": 2,
+    "concept": "system choice and potential energy",
+    "hints": [
+      "Can a single-object system store gravitational potential energy?",
+      "Forces from outside the system do external work rather than changing U."
+    ],
+    "mistake_type": "Included U_g in a single-object system that excluded Earth"
+  },
+  {
+    "question": "A spring stores 8.0 J when stretched by 0.10 m. How much energy does it store when stretched by 0.30 m?",
+    "options": ["24 J", "36 J", "72 J", "96 J"],
+    "correct_index": 2,
+    "explanation": "Tripling stretch (0.10 m → 0.30 m) multiplies U_s by 3² = 9, giving 8.0 × 9 = 72 J.",
+    "difficulty": 2,
+    "concept": "elastic energy ratio",
+    "hints": [
+      "The stretch tripled from 0.10 m to 0.30 m.",
+      "Multiply 8.0 J by 3² = 9."
+    ],
+    "mistake_type": "Multiplied spring energy by 3 instead of 3² = 9"
+  }
+]

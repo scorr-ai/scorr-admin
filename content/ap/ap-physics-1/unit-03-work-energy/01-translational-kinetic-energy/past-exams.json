@@ -1,0 +1,17 @@
+[
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 1, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "medium",
+    "question_text": "Two carts roll on a straight horizontal track. Cart A (mass m) moves east at speed 2v, while Cart B (mass 2m) moves west at speed v.\n(a) Express the kinetic energy of Cart A and Cart B in terms of m and v, and state which cart has greater kinetic energy.\n(b) Cart B reverses direction and travels east at speed v. Explain whether its kinetic energy changes.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates K_A = 1/2 m (2v)^2 = 2 m v^2", "points": 1 },
+      { "criterion": "Calculates K_B = 1/2 (2m) v^2 = m v^2 and identifies K_A > K_B", "points": 1 },
+      { "criterion": "States kinetic energy does NOT change when direction reverses", "points": 1 },
+      { "criterion": "Justifies using scalar nature of K and v^2 >= 0", "points": 1 }
+    ]
+  }
+]
