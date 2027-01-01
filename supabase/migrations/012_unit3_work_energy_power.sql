@@ -50,10 +50,10 @@ BEGIN
     v_unit_id,
     'Translational Kinetic Energy',
     '3.1',
-    $md$# Translational Kinetic Energy
+    '# Translational Kinetic Energy
 **AP Physics 1 — Unit 3: Work, Energy, and Power | College Board Topic 3.1**
 
-When forces change direction or magnitude along a curved path, tracking acceleration with Newton's Second Law at every instant becomes messy. Energy gives us a **scalar shortcut** that compares the start and end of a trip without worrying about every detail in between. Any object with mass $m$ moving at speed $v$ carries **translational kinetic energy**—the energy of moving from one place to another.
+When forces change direction or magnitude along a curved path, tracking acceleration with Newton''s Second Law at every instant becomes messy. Energy gives us a **scalar shortcut** that compares the start and end of a trip without worrying about every detail in between. Any object with mass $m$ moving at speed $v$ carries **translational kinetic energy**—the energy of moving from one place to another.
 
 By the end of this lesson you will be able to:
 - Calculate translational kinetic energy using $K = \frac{1}{2} m v^2$
@@ -97,7 +97,7 @@ $$K = \frac{1}{2} m v^2$$
 
 ## AP Exam Traps
 - **Trap 1**: Never write negative kinetic energy for negative velocity.
-- **Trap 2**: Compute $\Delta K = \frac{1}{2}m(v_f^2 - v_i^2)$, never $\frac{1}{2}m(v_f - v_i)^2$.$md$,
+- **Trap 2**: Compute $\Delta K = \frac{1}{2}m(v_f^2 - v_i^2)$, never $\frac{1}{2}m(v_f - v_i)^2$.',
     'kinetic-energy',
     7,
     25,
@@ -114,7 +114,7 @@ $$K = \frac{1}{2} m v^2$$
     v_unit_id,
     'Work',
     '3.2',
-    $md$# Work
+    '# Work
 **AP Physics 1 — Unit 3: Work, Energy, and Power | College Board Topic 3.2**
 
 In physics, **work** is the mechanical transfer of energy into or out of a system by a force acting over a displacement. Only the force component **parallel** to the displacement does work.
@@ -144,7 +144,7 @@ $$W = F_\parallel d = F d \cos\theta \qquad W_{\text{net}} = \Delta K = \frac{1}
 
 **Solution:**
 1. Area under $F$–$x$ triangle: $W_{\text{net}} = \frac{1}{2}(4.0)(16) = \mathbf{+32\ \text{J}}$.
-2. $32 = \frac{1}{2}(4.0)v_f^2 \implies v_f = \mathbf{4.0\ \text{m/s}}$.$md$,
+2. $32 = \frac{1}{2}(4.0)v_f^2 \implies v_f = \mathbf{4.0\ \text{m/s}}$.',
     'work-force-angle',
     7,
     25,
@@ -161,7 +161,7 @@ $$W = F_\parallel d = F d \cos\theta \qquad W_{\text{net}} = \Delta K = \frac{1}
     v_unit_id,
     'Potential Energy',
     '3.3',
-    $md$# Potential Energy
+    '# Potential Energy
 **AP Physics 1 — Unit 3: Work, Energy, and Power | College Board Topic 3.3**
 
 Potential energy is **stored energy of configuration** inside a multi-object system (block + Earth, or block + spring). A single isolated object cannot store potential energy.
@@ -189,7 +189,7 @@ $$\Delta U_g = m g \Delta y = m g (y_f - y_i) \qquad U_s = \frac{1}{2} k x^2$$
 
 **Solution:**
 1. $U_i = \frac{1}{2}(400)(0.10)^2 = 2.0\ \text{J}$, $U_f = \frac{1}{2}(400)(0.30)^2 = 18.0\ \text{J}$.
-2. $\Delta U_s = 18.0 - 2.0 = \mathbf{+16.0\ \text{J}}$.$md$,
+2. $\Delta U_s = 18.0 - 2.0 = \mathbf{+16.0\ \text{J}}$.',
     'potential-energy',
     7,
     25,
@@ -206,7 +206,7 @@ $$\Delta U_g = m g \Delta y = m g (y_f - y_i) \qquad U_s = \frac{1}{2} k x^2$$
     v_unit_id,
     'Conservation of Energy & Power',
     '3.4',
-    $md$# Conservation of Energy & Power
+    '# Conservation of Energy & Power
 **AP Physics 1 — Unit 3: Work, Energy, and Power | College Board Topic 3.4–3.5**
 
 When no non-conservative external work acts, mechanical energy $E = K + U$ is conserved ($K_i + U_i = K_f + U_f$). When friction acts, $K_i + U_i + W_f = K_f + U_f$ with $W_f = -f_k d < 0$. Power measures the rate of energy transfer: $P_{\text{avg}} = W/\Delta t$, $P_{\text{inst}} = Fv\cos\theta$.
@@ -229,7 +229,7 @@ When no non-conservative external work acts, mechanical energy $E = K + U$ is co
 
 **Solution:**
 1. $\frac{1}{2}(2.0)(36) = \frac{1}{2}(200)x^2 \implies x = \mathbf{0.60\ \text{m}}$.
-2. $W = (2.0)(10)(5.0) = 100\ \text{J} \implies P_{\text{avg}} = 100 / 2.5 = \mathbf{40\ \text{W}}$.$md$,
+2. $W = (2.0)(10)(5.0) = 100\ \text{J} \implies P_{\text{avg}} = 100 / 2.5 = \mathbf{40\ \text{W}}$.',
     'energy-conservation',
     7,
     30,
