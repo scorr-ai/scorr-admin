@@ -33,7 +33,7 @@ ORDER BY table_name, grantee, privilege_type;
 
 -- 4. Column-level privileges for PUBLIC, anon, and authenticated
 -- Expected:
---   - problems (authenticated): id, lesson_id, question, options, difficulty, concept, hints, created_at (NO correct_index, explanation, mistake_type).
+--   - problems (authenticated): id, lesson_id, question, options, difficulty, concept, created_at (NO correct_index, explanation, hints, mistake_type).
 --   - past_exam_questions (authenticated): id, lesson_id, year, exam_type, question_ref, points, difficulty, question_text, diagram_url, created_at (NO rubric).
 --   - support_requests (authenticated): NO admin_notes.
 SELECT table_name, column_name, grantee, privilege_type

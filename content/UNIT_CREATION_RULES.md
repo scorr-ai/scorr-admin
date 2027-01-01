@@ -13,25 +13,26 @@ content/<track>/<subject-slug>/
     ├── unit.json
     └── <NN>-<lesson-slug>/
         ├── lesson.json
-        ├── lesson.md        # Full Deep Dive article (diagrams + worked examples)
+        ├── lesson.md        # Full Deep Dive article (source of truth — sync overwrites DB concept_note)
         ├── problems.json    # Quick checks + Unit Test + Cram pool
         └── past-exams.json  # Boss FRQ + Unit Test FRQ + Cram FRQ
 ```
 
 - Zero-pad numbers (`unit-03-work-energy`, `01-work`, `02-kinetic-energy`, ...).
-- Keep `subject.json` (`total_units`) and `unit.json` (`total_lessons`) accurate.
+- Keep `subject.json` (`total_units`, future `ap_exam_date`) and `unit.json` (`total_lessons`) accurate before syncing.
 
 ---
 
-## 2. Adding a New Subject
+## 2. Adding a New Subject & Launch Gate
 
-1. **Database (`subjects` table)**:
-   - Insert a row with `slug` (e.g. `ap-chemistry`), `title` (e.g. `AP Chemistry`), `description`, `ap_exam_date` (`YYYY-MM-DD`), and `total_units`.
-   - `scorr-web` discovers live subjects **dynamically** on `/dashboard` and `/subjects/[subjectSlug]` — any subject with at least 1 unit + 1 lesson becomes live automatically (no hardcoded subject list needed).
-2. **Exam Date Config**:
-   - Set `subjects.ap_exam_date` in Supabase and optionally add the confirmed fallback in `scorr-web/src/lib/config/exam.ts` (`FALLBACK_EXAM_DATES`). Never guess dates.
-3. **Subject Scoping in `scorr-web`**:
-   - Topic-to-simulation (`resolveSimType`), Learn & Try (`getLearnTryBitesForLesson`), and Checkpoint (`getCheckpointQuestionsForLesson`) are scoped by `subjectSlug`. Add a dedicated subject branch when building interactive content for a new subject so physics simulations/diagrams never leak into other subjects.
+1. **Launch Gate (`≥1 lesson = live`)**:
+   - In `scorr-web`, any `subjects` row with ≥1 unit and ≥1 lesson immediately becomes **live** on `/dashboard` and `/subjects/[subjectSlug]` — enabling Predicted AP Score, Today's Mission, Unit Test, and Cram.
+   - **Never insert a `subjects` row** until the first unit meets the minimum content pools (§8) and passes Flow QA (§9).
+2. **Silent Fallback for New Subjects**:
+   - A new subject will **silently receive NO Learn & Try bites, NO checkpoint questions, NO CED standards line, and NO simulations** until explicit `subjectSlug` branches are added in `scorr-web`.
+   - Prefix all new IDs with the subject slug (e.g. `chem-3a-num`, `cp-chem-3a-trap`, `chem-enthalpy-diagram`) so keys never collide across subjects.
+3. **Database & Exam Date**:
+   - Set `subjects.ap_exam_date` (`YYYY-MM-DD`) in `subject.json` and add the confirmed date to `scorr-web/src/lib/config/exam.ts` (`FALLBACK_EXAM_DATES`). Never guess dates.
 
 ---
 
@@ -47,7 +48,7 @@ content/<track>/<subject-slug>/
 }
 ```
 
-**`lesson.json`**:
+**`lesson.json`** (all fields **explicit** — `sync-content.mjs` rejects missing `estimated_minutes` or `xp_reward`):
 ```json
 {
   "order_num": 1,
@@ -59,59 +60,84 @@ content/<track>/<subject-slug>/
 }
 ```
 
-- **AP Topic Codes**: Prefer College Board CED numbering (e.g. `3.1`–`3.4`). If DB rows use lettered codes (`3.A`–`3.D`), register bidirectional aliases in `scorr-web/src/lib/lesson/learn-and-try.ts` (`TOPIC_ALIASES`).
-- **Session Length**: `scorr-web`'s mission UI is built around a **~7-minute** active session (full detailed notes live in **Go deeper**).
+- **AP Topic Codes**: Prefer College Board CED numbering (e.g. `3.1`–`3.4`). If DB rows use lettered codes (`3.A`–`3.D`), register bidirectional aliases in `scorr-web/src/lib/lesson/learn-and-try.ts` (`TOPIC_ALIASES`, scoped by `subjectSlug`).
+- **Session Length**: `scorr-web`'s mission UI is built around a **~7-minute** active session; full detailed notes live in **Go deeper** (`lesson.md`).
 
 ---
 
 ## 4. `problems.json` Rules (Quick Checks, Unit Test & Cram)
 
-- **Minimum 5–10 original MCQs per lesson** (balanced across `difficulty`: `1` Easy, `2` Medium, `3` Hard). Unit Tests require enough questions across the unit to enable **Test-out (`≥80%`)**.
-- **Do not copy** Khan Academy, College Board, or third-party wording, numbers, or examples.
-- Every item **must** include:
+- **Minimum 5–10 original MCQs per lesson** (and **≥15 MCQs across the unit** so Unit Test **Test-out (`≥80%`)** is enabled).
+- **Originality**: Do not copy Khan Academy, College Board, or third-party wording, numbers, or examples.
+- Every item **must** explicitly include:
   - `question` (clear, unambiguous, units and `g = 10 m/s²` or `9.8 m/s²` stated when needed)
-  - `options` (4 distinct choices)
-  - `correct_index` (`0`–`3`) — **server-only** (never sent in initial client payloads)
-  - `explanation` (concise step-by-step why the answer is right — **server-only**)
+  - `options` (exactly **4** distinct choices)
+  - `correct_index` (`0`–`3`) — **server-only**
+  - `explanation` (step-by-step why the answer is right — **server-only**)
   - `difficulty` (`1 | 2 | 3`)
   - `concept` (short tag)
-  - `hints`: 2-step pre-written hint ladder `["Nudge...", "Setup..."]` — **server-only** (fetched on demand via `/api/check-answer`)
-  - `mistake_type`: student-friendly diagnosis saved to Mistake Notebook when wrong — **server-only**
+  - `hints`: 2-step pre-written hint ladder `["Nudge...", "Setup..."]` — **server-only** (served on demand via `/api/check-answer`)
+  - `mistake_type`: student-friendly diagnosis — **server-only**
 
 ---
 
 ## 5. `past-exams.json` Rules (Boss FRQ & Unit Test FRQ)
 
 - **Minimum 1–2 FRQs per lesson** (`difficulty`: `"easy" | "medium" | "hard"`).
-- **Provenance rule**:
-  - For original Scorr-written FRQs, set `"exam_type": "Scorr Practice FRQ"` and `"question_ref": "Practice FRQ 1, Part (a)-(b)"` (never label original FRQs as official College Board AP exams or `"Official Scoring Rubric"`).
+- **Provenance rule** (`exam_type` is **required** — `sync-content.mjs` never defaults it):
+  - For original Scorr-written FRQs, set `"exam_type": "Scorr Practice FRQ"` and `"question_ref": "Practice FRQ 1, Part (a)-(b)"` (never label original FRQs as official College Board exams or `"Official Scoring Rubric"`).
 - Every item includes `year`, `exam_type`, `question_ref`, `points`, `difficulty`, `question_text`, `diagram_url` (`null` if none), and `rubric` (`[{ "criterion": "...", "points": <number> }]` summing to `points` — **server-only**).
 
 ---
 
 ## 6. Interactive Flow Wiring in `scorr-web`
 
-For every new lesson/unit to get the full Khan-level + simulation-first experience:
-1. **SVG Diagrams** (`scorr-web/src/components/lesson/lesson-diagrams.tsx`): Add original SVG diagrams for each core concept and register their `DiagramKey`.
-2. **Learn & Try Bites** (`scorr-web/src/lib/lesson/learn-and-try.ts` + server-only `numeric-checks.ts`):
-   - Add `AP_STANDARDS_BY_TOPIC[topic]` and 2 `LearnTryBite` entries (diagram + ≤120-word summary + step-by-step `workedExample` + numeric `tryIt` with server-only key in `NUMERIC_ANSWER_KEYS`).
-3. **Simulation & Scenarios** (`simulation-tab.tsx` + `scenarios.ts`):
-   - Implement interactive sim emitting `onSimStateChange` state, register `SimScenario[]` with `predictQuestion`, `instruction`, `targetDescription`, `checkSuccess` (must NOT be satisfied on mount), and `takeaway`.
-   - If a simulation is not built yet, leave `sim_type: null` (renders honest "Simulation coming soon" fallback without blocking completion).
-4. **Confidence Checkpoint** (`checkpoint-prompts.ts` + server-only `checkpoint-keys.ts`):
-   - Add 2–3 mixed questions (`numeric`, `trap`, `graph`) per topic so the end-of-lesson checkpoint never renders empty.
-5. **Deep Dive** (`lesson.md`):
-   - Follow [CONCEPT_NOTE_FORMAT.md](./CONCEPT_NOTE_FORMAT.md). `DeepDiveModal` automatically renders the lesson's `LearnTryBite` diagrams + worked examples alongside `lesson.md`.
+For every new lesson/unit:
+1. **SVG Diagrams** (`lesson-diagrams.tsx`): Add original SVG diagrams and register subject-prefixed `DiagramKey`s.
+2. **Learn & Try Bites** (`learn-and-try.ts` + server-only `numeric-checks.ts`): Add `AP_STANDARDS_BY_TOPIC[topic]` (scoped by `subjectSlug`), 2 `LearnTryBite` entries (diagram + ≤120-word summary + step-by-step `workedExample` + numeric `tryIt`), and server-only `NUMERIC_ANSWER_KEYS` (subject-prefixed IDs).
+3. **Simulation & Scenarios** (`simulation-tab.tsx` + `scenarios.ts`): Implement interactive sim emitting `onSimStateChange`, register `SimScenario[]` (targets must NOT be pre-hit on mount), or set `sim_type: null` for honest "Simulation coming soon" fallback.
+4. **Confidence Checkpoint** (`checkpoint-prompts.ts` + server-only `checkpoint-keys.ts`): Add 2–3 mixed questions (`numeric`, `trap`, `graph`) per topic so the checkpoint is never empty.
+5. **Deep Dive** (`lesson.md`): Follow [CONCEPT_NOTE_FORMAT.md](./CONCEPT_NOTE_FORMAT.md). Note that `lesson.md` is the source of truth — `sync-content.mjs` overwrites DB `concept_note` edits.
 
 ---
 
 ## 7. SQL Migrations & Security Rules (`scorr-admin/supabase/`)
 
-- **Single SQL home**: All Supabase migrations live in `scorr-admin/supabase/migrations/` (numbered `012_...`, `013_...`, etc.) alongside `scorr-admin/supabase/verify_security.sql`.
-- **Dollar-quoting**: When a `DO` block embeds Markdown containing `$$` LaTeX math, use `DO $do$` … `END $do$;` for the outer block and `$md$` … `$md$` for the Markdown string.
-- **Idempotent seeding**:
-  - Use `CREATE UNIQUE INDEX IF NOT EXISTS ...` before `ON CONFLICT`.
-  - Never `DELETE` from `problems` when reseeding — use `INSERT ... SELECT ... WHERE NOT EXISTS (...)` so `cram_problem_uses` foreign keys stay intact.
+- **Single SQL home**: All migrations live in `scorr-admin/supabase/migrations/` (`012_...`, etc.) alongside `scorr-admin/supabase/verify_security.sql`.
+- **Dollar-quoting**: Use `DO $do$` … `END $do$;` for outer blocks when Markdown contains `$$` LaTeX math.
 - **Column & RLS security**:
-  - Never grant `SELECT` on `problems.correct_index`, `problems.explanation`, `problems.hints`, `problems.mistake_type`, or `past_exam_questions.rubric` to `anon` or `authenticated`.
-  - Re-run `verify_security.sql` after any schema migration.
+  - Revoke table-level `SELECT` from `PUBLIC, anon, authenticated` on `problems` and `past_exam_questions`, and grant `SELECT` only on safe columns to `authenticated` (`correct_index`, `explanation`, `hints`, `mistake_type`, and `rubric` stay server-only).
+  - Revoke `EXECUTE` on `scorr_*` RPCs from `PUBLIC, anon, authenticated`.
+  - Never run `sync-content.mjs --force` on any database with student data (forbidden by script guard).
+
+---
+
+## 8. Validation Gate (Before Sync / Seed)
+
+Run and verify before syncing or committing any new unit:
+- **JSON schema**: Every `problems.json` item has `options.length === 4`, `correct_index` in `0..3`, non-empty `explanation`, `concept`, `hints` (2 items), `mistake_type`, and `difficulty` in `1..3`.
+- **Rubric sum**: Every `past-exams.json` FRQ's `rubric` points sum exactly to `points`, and `exam_type` is explicitly set.
+- **Uniqueness & counts**: No duplicate questions or `(year, question_ref)` pairs within a lesson; `subject.json` `total_units` matches unit folders; `unit.json` `total_lessons` matches lesson folders.
+- **Human correctness & originality**: Manually verify every numeric answer key, tolerance, unit, direction, and FRQ rubric; confirm 0 copied text/numbers/diagrams from external sources.
+
+---
+
+## 9. Flow QA (Before Marking Unit Live)
+
+- **Step budget**: Every lesson flow is **≤12 steps** with no empty or heading-only bites.
+- **Simulation targets**: No scenario target is pre-hit on mount; **↺ Reset** restores defaults and clears target-hit state; **I don't know yet** works on Predict, Try-It, Quick Checks, and Checkpoint.
+- **XP & Checkpoint honesty**: Bites-only or revealed-all completions grant `0` XP and do not mark `completed`; Checkpoint renders 2–3 mixed questions (`numeric` + `trap` + `graph`) and persists mistakes to Mistake Notebook.
+- **Unit Test & Cram**: Unit has **≥15 MCQs** across lessons so Test-out (`≥80%`) is eligible; Cram day queue rotates across lessons.
+- **Responsive screenshots**: Verify at desktop (`1440px`+) and mobile (`390px`) with `≥44px` tap targets and zero horizontal scroll.
+
+---
+
+## 10. Seed Safety & Post-Migration Verification
+
+- **Idempotent seeds**: Always use `CREATE UNIQUE INDEX IF NOT EXISTS` before `ON CONFLICT ... DO UPDATE`, and insert missing problems with `WHERE NOT EXISTS` (never `DELETE` rows referenced by `cram_problem_uses`).
+- **Verification queries**: After running any migration or seed SQL, run [verify_security.sql](../supabase/verify_security.sql) and verify:
+  - `rowsecurity = true` on all `public` tables
+  - Zero `PUBLIC` / `anon` / `authenticated` table-level `SELECT` on `problems` or `past_exam_questions`
+  - Zero `PUBLIC` / `anon` / `authenticated` `EXECUTE` on `scorr_*` RPCs
+- **Rollback note**: Keep a rollback snippet (`DELETE FROM public.lessons WHERE ...` only on unlaunched/zero-progress lessons; never drop tables or delete lessons with student `progress`).
+- **Launch gate**: Only after §8, §9, and `verify_security.sql` pass should a new subject or unit be announced live.

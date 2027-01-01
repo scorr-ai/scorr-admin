@@ -28,8 +28,33 @@ function listDirs(dirPath) {
     .sort()
 }
 
+async function assertSafeForceIfRequested() {
+  if (!forceReplace) return
+  for (const tbl of ['progress', 'cram_problem_uses', 'past_exam_attempts', 'unit_test_attempts']) {
+    const { count, error } = await supabase
+      .from(tbl)
+      .select('*', { count: 'exact', head: true })
+    if (!error && (count ?? 0) > 0) {
+      throw new Error(
+        `--force is forbidden on databases with student data (${tbl} has ${count} rows). Use non-destructive sync.`
+      )
+    }
+  }
+}
+
 async function syncProblems(lessonId, problems) {
   if (!Array.isArray(problems)) return
+  for (const p of problems) {
+    if (!Array.isArray(p.options) || p.options.length !== 4) {
+      throw new Error(`Problem "${String(p.question).slice(0, 50)}" must have exactly 4 options.`)
+    }
+    if (typeof p.correct_index !== 'number' || p.correct_index < 0 || p.correct_index > 3) {
+      throw new Error(`Problem "${String(p.question).slice(0, 50)}" must have correct_index 0-3.`)
+    }
+    if (!p.explanation || !p.concept) {
+      throw new Error(`Problem "${String(p.question).slice(0, 50)}" must specify explanation and concept.`)
+    }
+  }
 
   if (forceReplace) {
     await supabase.from('problems').delete().eq('lesson_id', lessonId)
@@ -94,6 +119,11 @@ async function syncProblems(lessonId, problems) {
 
 async function syncPastExams(lessonId, pastExams) {
   if (!Array.isArray(pastExams)) return
+  for (const q of pastExams) {
+    if (!q.exam_type || typeof q.exam_type !== 'string') {
+      throw new Error(`FRQ "${q.question_ref}" must explicitly specify exam_type (e.g. "Scorr Practice FRQ").`)
+    }
+  }
 
   if (forceReplace) {
     await supabase.from('past_exam_questions').delete().eq('lesson_id', lessonId)
@@ -102,7 +132,7 @@ async function syncPastExams(lessonId, pastExams) {
       pastExams.map((q) => ({
         lesson_id: lessonId,
         year: q.year,
-        exam_type: q.exam_type ?? 'AP Physics 1',
+        exam_type: q.exam_type,
         question_ref: q.question_ref,
         points: q.points ?? 4,
         difficulty: q.difficulty ?? 'medium',
@@ -134,7 +164,7 @@ async function syncPastExams(lessonId, pastExams) {
       toInsert.map((q) => ({
         lesson_id: lessonId,
         year: q.year,
-        exam_type: q.exam_type ?? 'AP Physics 1',
+        exam_type: q.exam_type,
         question_ref: q.question_ref,
         points: q.points ?? 4,
         difficulty: q.difficulty ?? 'medium',
@@ -154,6 +184,12 @@ async function syncLesson(unitId, lessonDir) {
   const mdPath = path.join(lessonDir, 'lesson.md')
   const conceptNote = fs.existsSync(mdPath) ? fs.readFileSync(mdPath, 'utf8') : ''
 
+  if (typeof meta.estimated_minutes !== 'number' || typeof meta.xp_reward !== 'number') {
+    throw new Error(
+      `Lesson "${meta.title}" (${lessonDir}) must explicitly specify numeric estimated_minutes and xp_reward.`
+    )
+  }
+
   const { data: lesson, error: lessonErr } = await supabase
     .from('lessons')
     .upsert(
@@ -163,8 +199,8 @@ async function syncLesson(unitId, lessonDir) {
         title: meta.title,
         ap_topic: meta.ap_topic ?? null,
         sim_type: meta.sim_type ?? null,
-        estimated_minutes: meta.estimated_minutes ?? 15,
-        xp_reward: meta.xp_reward ?? 20,
+        estimated_minutes: meta.estimated_minutes,
+        xp_reward: meta.xp_reward,
         concept_note: conceptNote,
       },
       { onConflict: 'unit_id,order_num' }
@@ -181,6 +217,7 @@ async function syncLesson(unitId, lessonDir) {
 }
 
 async function main() {
+  await assertSafeForceIfRequested()
   console.log(
     forceReplace
       ? 'Running content sync (--force: overwriting problems & FRQs from local files)...'
