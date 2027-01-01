@@ -13,5 +13,20 @@
       { "criterion": "States kinetic energy does NOT change when direction reverses", "points": 1 },
       { "criterion": "Justifies using scalar nature of K and v^2 >= 0", "points": 1 }
     ]
+  },
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 2, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "hard",
+    "question_text": "A 1,000 kg car accelerates from 10 m/s to 20 m/s on a level road.\n(a) Calculate the change in kinetic energy ΔK of the car.\n(b) A student estimates ΔK by computing ½ m (v_f - v_i)^2 = 50,000 J. Explain why the student's method is incorrect.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates K_i = 1/2(1000)(10^2) = 50,000 J", "points": 1 },
+      { "criterion": "Calculates K_f = 1/2(1000)(20^2) = 200,000 J", "points": 1 },
+      { "criterion": "Finds ΔK = K_f - K_i = 150,000 J", "points": 1 },
+      { "criterion": "Explains ΔK = 1/2 m (v_f^2 - v_i^2) != 1/2 m (v_f - v_i)^2", "points": 1 }
+    ]
   }
 ]

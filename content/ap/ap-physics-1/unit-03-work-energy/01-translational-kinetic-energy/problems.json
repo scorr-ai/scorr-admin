@@ -63,5 +63,70 @@
       "How does K change when v increases by a factor of 3?"
     ],
     "mistake_type": "Assumed stopping distance scales linearly with speed instead of v²"
+  },
+  {
+    "question": "A 1,200 kg car accelerates from 10 m/s to 20 m/s. What is the change in its kinetic energy ΔK?",
+    "options": ["60,000 J", "120,000 J", "180,000 J", "240,000 J"],
+    "correct_index": 2,
+    "explanation": "K_i = ½(1200)(10)² = 60,000 J and K_f = ½(1200)(20)² = 240,000 J, so ΔK = 240,000 − 60,000 = 180,000 J.",
+    "difficulty": 2,
+    "concept": "change in kinetic energy",
+    "hints": [
+      "Compute K_f − K_i, NOT ½m(v_f − v_i)².",
+      "K_f = 240,000 J and K_i = 60,000 J."
+    ],
+    "mistake_type": "Computed ½m(Δv)² instead of ½m(v_f² − v_i²)"
+  },
+  {
+    "question": "Two pucks have equal kinetic energy K. Puck 1 has mass m and speed v₁. Puck 2 has mass 9m. What is Puck 2's speed v₂ in terms of v₁?",
+    "options": ["v₁ / 9", "v₁ / 3", "3 v₁", "9 v₁"],
+    "correct_index": 1,
+    "explanation": "Setting ½m v₁² = ½(9m) v₂² gives v₂² = v₁² / 9, so v₂ = v₁ / 3.",
+    "difficulty": 3,
+    "concept": "equal kinetic energy speed ratio",
+    "hints": [
+      "Set ½m v₁² equal to ½(9m) v₂².",
+      "Divide by 9, then take the square root."
+    ],
+    "mistake_type": "Forgot square root when solving for speed from mass ratio in K"
+  },
+  {
+    "question": "A 0.50 kg ball passes a window going upward at 8.0 m/s and later passes the same window going downward at 8.0 m/s. What is ΔK between these two instants?",
+    "options": ["−32 J", "−16 J", "0 J", "+32 J"],
+    "correct_index": 2,
+    "explanation": "Both instants have the same speed (8.0 m/s), so K = ½(0.50)(8.0)² = 16 J at both times and ΔK = 0 J.",
+    "difficulty": 2,
+    "concept": "kinetic energy direction independence",
+    "hints": [
+      "Kinetic energy depends only on speed, not direction.",
+      "Compare K_i and K_f when |v_i| = |v_f|."
+    ],
+    "mistake_type": "Treated ΔK as a vector change like Δv"
+  },
+  {
+    "question": "A 3.0 kg block's kinetic energy increases from 24 J to 96 J. By what factor did its speed increase?",
+    "options": ["2×", "3×", "4×", "16×"],
+    "correct_index": 0,
+    "explanation": "K_f / K_i = 96 / 24 = 4. Since K ∝ v², speed increased by √4 = 2×.",
+    "difficulty": 3,
+    "concept": "inverting v^2 scaling",
+    "hints": [
+      "Find the ratio K_f / K_i = 96 / 24.",
+      "Take the square root of the kinetic energy ratio to find v_f / v_i."
+    ],
+    "mistake_type": "Confused kinetic energy factor (4×) with speed factor (√4 = 2×)"
+  },
+  {
+    "question": "A 2.0 kg toy car has 36 J of kinetic energy. What is its speed?",
+    "options": ["3.0 m/s", "6.0 m/s", "18 m/s", "36 m/s"],
+    "correct_index": 1,
+    "explanation": "36 = ½(2.0)v² = v², so v = √36 = 6.0 m/s.",
+    "difficulty": 1,
+    "concept": "solving for speed from K",
+    "hints": [
+      "Substitute m = 2.0 kg and K = 36 J into K = ½mv².",
+      "Take the square root of v²."
+    ],
+    "mistake_type": "Forgot to take square root when solving K = ½mv² for v"
   }
 ]

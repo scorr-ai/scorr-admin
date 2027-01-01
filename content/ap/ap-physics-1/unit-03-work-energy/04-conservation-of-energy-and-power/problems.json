@@ -68,5 +68,70 @@
       "Use P = F v."
     ],
     "mistake_type": "Divided F by v instead of using P = Fv"
+  },
+  {
+    "question": "A 2.0 kg block glides on a frictionless floor at 6.0 m/s and collides head-on with an ideal spring (k = 200 N/m). What is the maximum compression of the spring?",
+    "options": ["0.30 m", "0.60 m", "1.2 m", "3.6 m"],
+    "correct_index": 1,
+    "explanation": "Initial kinetic energy K_i = ½(2.0)(6.0)² = 36 J converts to elastic energy U_s = ½(200)x² = 100 x². Thus x² = 0.36 → x = 0.60 m.",
+    "difficulty": 3,
+    "concept": "kinetic to spring energy conversion",
+    "hints": [
+      "Set ½mv² = ½kx² at maximum compression (when v = 0).",
+      "Solve 36 = 100 x², then take the square root."
+    ],
+    "mistake_type": "Forgot square root when solving ½mv² = ½kx² for x"
+  },
+  {
+    "question": "A 4.0 kg block starts from rest at height 5.0 m on a frictionless ramp (g = 10 m/s²), then slides across a rough horizontal floor (μ_k = 0.25) until it stops. How far does it slide on the rough floor?",
+    "options": ["10 m", "15 m", "20 m", "40 m"],
+    "correct_index": 2,
+    "explanation": "Initial U_i = mgh = 200 J is dissipated by friction work f_k d = μ_k m g d = 0.25(4.0)(10)d = 10 d. Thus 10 d = 200 → d = 20 m.",
+    "difficulty": 3,
+    "concept": "energy conservation with friction stopping distance",
+    "hints": [
+      "Set initial U_g = mgh equal to the magnitude of friction work μ_k m g d.",
+      "Notice mass m cancels: h = μ_k d."
+    ],
+    "mistake_type": "Used normal force without μ_k or forgot to convert height to distance"
+  },
+  {
+    "question": "A 3.0 kg block is launched up a frictionless 30° ramp at 8.0 m/s (g = 10 m/s²). What maximum vertical height h does it reach?",
+    "options": ["1.6 m", "3.2 m", "6.4 m", "9.6 m"],
+    "correct_index": 1,
+    "explanation": "By conservation of energy, ½mv² = mgh → h = v² / (2g) = 64 / 20 = 3.2 m (ramp angle cancels for vertical height).",
+    "difficulty": 2,
+    "concept": "ramp launch max height",
+    "hints": [
+      "Set initial kinetic energy ½mv² equal to final potential energy mgh.",
+      "Solve h = v² / (2g)."
+    ],
+    "mistake_type": "Multiplied vertical height by sin 30° unnecessarily"
+  },
+  {
+    "question": "A 1,000 kg elevator carries a 500 kg load upward at a constant speed of 2.0 m/s (g = 10 m/s²). What power does the motor deliver?",
+    "options": ["10,000 W", "20,000 W", "30,000 W", "60,000 W"],
+    "correct_index": 2,
+    "explanation": "At constant speed, upward cable tension equals total weight: F = (1000 + 500)(10) = 15,000 N. Power P = Fv = 15,000 × 2.0 = 30,000 W.",
+    "difficulty": 3,
+    "concept": "elevator lifting power",
+    "hints": [
+      "Find total mass (1,000 + 500 = 1,500 kg) and total weight mg.",
+      "Use P = F v at constant velocity."
+    ],
+    "mistake_type": "Used only elevator mass or load mass instead of total mass"
+  },
+  {
+    "question": "A water pump raises 20 kg of water by 5.0 m every 4.0 s (g = 10 m/s²). What is its minimum average power output?",
+    "options": ["100 W", "250 W", "1,000 W", "4,000 W"],
+    "correct_index": 1,
+    "explanation": "Work per 4.0 s cycle is mgh = 20 × 10 × 5.0 = 1,000 J. Average power P = 1,000 / 4.0 = 250 W.",
+    "difficulty": 1,
+    "concept": "pump average power",
+    "hints": [
+      "Compute work W = mgh = 1,000 J.",
+      "Divide by Δt = 4.0 s."
+    ],
+    "mistake_type": "Multiplied work by time instead of dividing"
   }
 ]

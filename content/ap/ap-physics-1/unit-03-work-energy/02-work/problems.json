@@ -63,5 +63,70 @@
       "A linearly increasing force from 0 to 10 N forms a triangle: Area = ½ × base × height."
     ],
     "mistake_type": "Used rectangle area F_max × d instead of triangle area ½ F_max × d"
+  },
+  {
+    "question": "A 10 kg crate is pushed 5.0 m up a frictionless 30° incline (g = 10 m/s², sin 30° = 0.50). How much work does gravity do on the crate?",
+    "options": ["−500 J", "−250 J", "+250 J", "+500 J"],
+    "correct_index": 1,
+    "explanation": "Gravity's component along the incline points down the ramp (opposite to upward displacement): W_g = −(mg sin 30°)d = −(100 × 0.50)(5.0) = −250 J.",
+    "difficulty": 3,
+    "concept": "work by gravity on incline",
+    "hints": [
+      "Gravity pulls downward while the crate moves up the ramp, so W_g is negative.",
+      "Only the component mg sin 30° (or vertical rise h = d sin 30°) contributes."
+    ],
+    "mistake_type": "Used mgd without sin θ or gave positive sign for upward motion"
+  },
+  {
+    "question": "A 3.0 kg block initially moving at 4.0 m/s experiences −18 J of net work. What is its final speed?",
+    "options": ["1.0 m/s", "2.0 m/s", "3.0 m/s", "6.0 m/s"],
+    "correct_index": 1,
+    "explanation": "K_i = ½(3.0)(4.0)² = 24 J. With W_net = −18 J, K_f = 24 − 18 = 6.0 J. Then ½(3.0)v_f² = 6.0 → v_f² = 4.0 → v_f = 2.0 m/s.",
+    "difficulty": 3,
+    "concept": "work-energy theorem with nonzero initial speed",
+    "hints": [
+      "Compute initial kinetic energy K_i = ½mv_i² first.",
+      "Add W_net = −18 J to K_i to get K_f, then solve for v_f."
+    ],
+    "mistake_type": "Set −18 J equal to ½mv_f² instead of K_f − K_i"
+  },
+  {
+    "question": "A 40 N horizontal force pushes on a 10 kg crate for 8.0 s, but static friction keeps the crate completely stationary. How much work does the 40 N force do?",
+    "options": ["0 J", "40 J", "320 J", "400 J"],
+    "correct_index": 0,
+    "explanation": "Because the crate does not move (d = 0 m), W = F d cos θ = 40 × 0 = 0 J.",
+    "difficulty": 1,
+    "concept": "zero displacement zero work",
+    "hints": [
+      "Check the displacement d of the crate.",
+      "Work requires force acting over a nonzero displacement."
+    ],
+    "mistake_type": "Multiplied force by time instead of displacement"
+  },
+  {
+    "question": "A horizontal force F(x) pushes a cart from x = 0 to x = 6.0 m. From 0 to 4.0 m, F = 10 N (constant). From 4.0 m to 6.0 m, F drops linearly from 10 N to 0 N. What is the total work done?",
+    "options": ["30 J", "40 J", "50 J", "60 J"],
+    "correct_index": 2,
+    "explanation": "Area = rectangle (10 × 4.0 = 40 J) + triangle (½ × 2.0 × 10 = 10 J) = 50 J.",
+    "difficulty": 2,
+    "concept": "piecewise F-x graph area",
+    "hints": [
+      "Split the area under the F–x graph into a rectangle (0 to 4 m) and a triangle (4 to 6 m).",
+      "Add 40 J + 10 J."
+    ],
+    "mistake_type": "Forgot the ½ factor on the triangular section of the F–x graph"
+  },
+  {
+    "question": "A student carries a 5.0 kg backpack 20 m horizontally down a hallway at constant speed (g = 10 m/s²). How much work does the student's upward support force do on the backpack?",
+    "options": ["0 J", "100 J", "500 J", "1,000 J"],
+    "correct_index": 0,
+    "explanation": "The upward support force is perpendicular (90°) to the horizontal displacement, so W = F d cos 90° = 0 J.",
+    "difficulty": 1,
+    "concept": "perpendicular support force work",
+    "hints": [
+      "What direction is the support force compared to the horizontal motion?",
+      "Perpendicular forces (θ = 90°) do zero work."
+    ],
+    "mistake_type": "Used weight × horizontal distance for work"
   }
 ]

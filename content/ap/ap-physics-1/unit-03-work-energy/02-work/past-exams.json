@@ -13,5 +13,20 @@
       { "criterion": "Computes W_net = 80 - 32 = +48 J and sets W_net = 1/2 m v_f^2", "points": 1 },
       { "criterion": "Solves for v_f = sqrt(96 / 5.0) = 4.4 m/s", "points": 1 }
     ]
+  },
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 2, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "hard",
+    "question_text": "A 2.0 kg cart starts from rest at x = 0 and is pushed along a frictionless track by a horizontal force F(x) that increases linearly from 0 N at x = 0 to 12 N at x = 4.0 m, then remains constant at 12 N from x = 4.0 m to x = 6.0 m.\n(a) Calculate the total work done on the cart from x = 0 to x = 6.0 m.\n(b) Determine the cart's speed at x = 6.0 m.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Calculates triangle area (0 to 4.0 m) = 1/2 * 4.0 * 12 = 24 J", "points": 1 },
+      { "criterion": "Calculates rectangle area (4.0 to 6.0 m) = 2.0 * 12 = 24 J and totals W = 48 J", "points": 1 },
+      { "criterion": "Sets W_net = 1/2 m v^2 with m = 2.0 kg", "points": 1 },
+      { "criterion": "Solves v = sqrt(48) = 6.9 m/s", "points": 1 }
+    ]
   }
 ]

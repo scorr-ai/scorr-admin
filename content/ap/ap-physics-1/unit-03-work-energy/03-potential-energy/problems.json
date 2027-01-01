@@ -68,5 +68,75 @@
       "Multiply 8.0 J by 3² = 9."
     ],
     "mistake_type": "Multiplied spring energy by 3 instead of 3² = 9"
+  },
+  {
+    "question": "A 2.0 kg ball falls from y = 10 m to y = 2.0 m (g = 10 m/s²). What is ΔU_g of the ball-Earth system?",
+    "options": ["−160 J", "−40 J", "+40 J", "+160 J"],
+    "correct_index": 0,
+    "explanation": "ΔU_g = m g (y_f − y_i) = 2.0 × 10 × (2.0 − 10) = −160 J.",
+    "difficulty": 2,
+    "concept": "negative change in U_g",
+    "hints": [
+      "When an object moves downward, y_f < y_i.",
+      "Multiply 20 N by Δy = −8.0 m."
+    ],
+    "mistake_type": "Dropped the negative sign when height decreased"
+  },
+  {
+    "question": "An ideal spring (k = 400 N/m) is already stretched by 0.10 m, and is then stretched further to 0.30 m. How much additional elastic potential energy ΔU_s is stored?",
+    "options": ["8.0 J", "16 J", "18 J", "20 J"],
+    "correct_index": 1,
+    "explanation": "U_i = ½(400)(0.10)² = 2.0 J and U_f = ½(400)(0.30)² = 18.0 J, so ΔU_s = 18.0 − 2.0 = 16 J.",
+    "difficulty": 3,
+    "concept": "change in elastic potential energy",
+    "hints": [
+      "Compute U_f − U_i, NOT ½k(x_f − x_i)².",
+      "U_f = 18 J and U_i = 2 J."
+    ],
+    "mistake_type": "Computed ½k(Δx)² instead of ½k(x_f² − x_i²)"
+  },
+  {
+    "question": "Spring A (constant k) is stretched by x, while Spring B (constant 2k) is stretched by x/2. How does Spring B's stored energy U_B compare to U_A?",
+    "options": ["U_B = ¼ U_A", "U_B = ½ U_A", "U_B = U_A", "U_B = 2 U_A"],
+    "correct_index": 1,
+    "explanation": "U_A = ½k x². U_B = ½(2k)(x/2)² = k(x²/4) = ¼ k x² = ½ U_A.",
+    "difficulty": 3,
+    "concept": "comparing spring energy",
+    "hints": [
+      "Substitute 2k and x/2 into U_B = ½ k_B x_B².",
+      "Note that (x/2)² = x²/4."
+    ],
+    "mistake_type": "Forgot to square the 1/2 factor in (x/2)²"
+  },
+  {
+    "question": "A 1.0 kg apple sits on a 1.0 m table (g = 10 m/s²) and falls 0.50 m onto a chair. Student 1 sets y = 0 at the floor; Student 2 sets y = 0 at the table. How do their values of ΔU_g compare?",
+    "options": [
+      "Student 1 gets a larger magnitude ΔU_g",
+      "Student 2 gets a larger magnitude ΔU_g",
+      "Both get the exact same ΔU_g = −5.0 J",
+      "Student 2 gets ΔU_g = 0 J"
+    ],
+    "correct_index": 2,
+    "explanation": "Changing the y = 0 reference shifts U_i and U_f by the same constant, so ΔU_g = mgΔy = −5.0 J is identical for both students.",
+    "difficulty": 2,
+    "concept": "reference height independence of ΔU_g",
+    "hints": [
+      "Only changes ΔU_g = mg(y_f − y_i) matter physically.",
+      "Does shifting y = 0 change y_f − y_i?"
+    ],
+    "mistake_type": "Thought changing y = 0 changes ΔU_g"
+  },
+  {
+    "question": "An ideal spring stores 18 J when compressed by 0.30 m. What is its spring constant k?",
+    "options": ["120 N/m", "200 N/m", "400 N/m", "600 N/m"],
+    "correct_index": 2,
+    "explanation": "18 = ½ k (0.30)² = 0.045 k → k = 18 / 0.045 = 400 N/m.",
+    "difficulty": 2,
+    "concept": "solving for spring constant k",
+    "hints": [
+      "Substitute U_s = 18 J and x = 0.30 m into U_s = ½ k x².",
+      "0.30² = 0.09, and ½(0.09) = 0.045."
+    ],
+    "mistake_type": "Forgot ½ or forgot to square 0.30 m when solving for k"
   }
 ]

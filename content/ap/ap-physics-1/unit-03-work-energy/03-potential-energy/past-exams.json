@@ -13,5 +13,20 @@
       { "criterion": "States the student is NOT correct", "points": 1 },
       { "criterion": "Justifies using x^2 >= 0 so both compression (-x) and stretch (+x) store +12 J", "points": 1 }
     ]
+  },
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 2, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "hard",
+    "question_text": "A 2.0 kg ball is lifted from a table (height 1.0 m above the floor) to a shelf (height 3.5 m above the floor), with g = 10 m/s².\n(a) Calculate the change in gravitational potential energy ΔU_g of the ball-Earth system.\n(b) If the system is redefined as ONLY the ball (excluding Earth), explain why gravitational potential energy is no longer stored in the system and how gravity affects the ball's energy.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Computes Δy = 3.5 - 1.0 = 2.5 m", "points": 1 },
+      { "criterion": "Calculates ΔU_g = 2.0 * 10 * 2.5 = +50 J", "points": 1 },
+      { "criterion": "Explains potential energy requires at least two interacting objects (ball + Earth)", "points": 1 },
+      { "criterion": "States gravity becomes an external force doing external work on the ball", "points": 1 }
+    ]
   }
 ]

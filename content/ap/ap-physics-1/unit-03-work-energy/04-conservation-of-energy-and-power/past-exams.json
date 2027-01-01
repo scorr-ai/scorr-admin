@@ -13,5 +13,20 @@
       { "criterion": "Applies E_i + W_f = E_f (or W_f = K_f - U_i)", "points": 1 },
       { "criterion": "Determines W_f = 36 - 80 = -44 J (with negative sign)", "points": 1 }
     ]
+  },
+  {
+    "year": 2026,
+    "exam_type": "Scorr Practice FRQ",
+    "question_ref": "Practice FRQ 2, Part (a)-(b)",
+    "points": 4,
+    "difficulty": "hard",
+    "question_text": "A 3.0 kg block slides on a frictionless horizontal track at 4.0 m/s and compresses an ideal spring (k = 300 N/m) until the block momentarily stops.\n(a) Calculate the maximum compression of the spring.\n(b) Next, a motor lifts the same 3.0 kg block vertically by 5.0 m at constant speed in 3.0 s (g = 10 m/s²). Calculate the average power delivered by the motor.",
+    "diagram_url": null,
+    "rubric": [
+      { "criterion": "Sets 1/2 m v^2 = 1/2 k x^2 with K_i = 0.5 * 3.0 * 16 = 24 J", "points": 1 },
+      { "criterion": "Solves x = sqrt(48 / 300) = 0.40 m", "points": 1 },
+      { "criterion": "Calculates work W = mgh = 3.0 * 10 * 5.0 = 150 J", "points": 1 },
+      { "criterion": "Calculates average power P = 150 / 3.0 = 50 W", "points": 1 }
+    ]
   }
 ]
