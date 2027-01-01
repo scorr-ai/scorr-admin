@@ -103,8 +103,10 @@ For every new lesson/unit:
 
 ## 7. SQL Migrations & Security Rules (`scorr-admin/supabase/`)
 
-- **Single SQL home**: All migrations live in `scorr-admin/supabase/migrations/` (`012_...`, etc.) alongside `scorr-admin/supabase/verify_security.sql`.
-- **Dollar-quoting**: Use `DO $do$` … `END $do$;` for outer blocks when Markdown contains `$$` LaTeX math.
+- **Single SQL home**: All migrations live in `scorr-admin/supabase/migrations/` (`012_...`, etc.) alongside `scorr-admin/supabase/verify_security.sql`. Keep each unit's schema/content seed in one consolidated, idempotent migration file with a verification `SELECT` count query at the bottom.
+- **String & dollar-quoting**:
+  - Use `DO $do$` … `END $do$;` for procedural blocks (never `DO $$`).
+  - **Never use `$md$` (or nested dollar-quotes)** for `concept_note` Markdown — LaTeX tokens like `$m$`, `$v$`, or `$$` inside Markdown trip Supabase's SQL Editor parser (`unterminated dollar-quoted string`). Always use **standard single-quoted SQL strings (`'...'`)** with apostrophes escaped as `''`.
 - **Column & RLS security**:
   - Revoke table-level `SELECT` from `PUBLIC, anon, authenticated` on `problems` and `past_exam_questions`, and grant `SELECT` only on safe columns to `authenticated` (`correct_index`, `explanation`, `hints`, `mistake_type`, and `rubric` stay server-only).
   - Revoke `EXECUTE` on `scorr_*` RPCs from `PUBLIC, anon, authenticated`.
